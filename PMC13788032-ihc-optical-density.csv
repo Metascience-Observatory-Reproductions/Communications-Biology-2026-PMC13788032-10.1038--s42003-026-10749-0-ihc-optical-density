@@ -1,0 +1,2401 @@
+sheet,cell,excel_row,group,column,value
+5d,C2,2,WT,Negative PBR1/4,5285.9
+5d,D2,2,WT,Positive PBR1/4,15605.1
+5d,E2,2,WT,Negative PBR2/4,9758.3
+5d,F2,2,WT,Positive PBR2/4,15912.6
+5d,G2,2,WT,Negative PBR3/4,11835.2
+5d,H2,2,WT,Positive PBR3/4,15880.1
+5d,I2,2,WT,Negative PBR2/3,10851.6
+5d,J2,2,WT,Positive PBR2/3,14096.1
+5d,C3,3,WT,Negative PBR1/4,10493.4
+5d,D3,3,WT,Positive PBR1/4,9055.3
+5d,E3,3,WT,Negative PBR2/4,6504.7
+5d,F3,3,WT,Positive PBR2/4,11927.5
+5d,G3,3,WT,Negative PBR3/4,6675.2
+5d,H3,3,WT,Positive PBR3/4,14174.1
+5d,I3,3,WT,Negative PBR2/3,6029.6
+5d,J3,3,WT,Positive PBR2/3,11628.8
+5d,C4,4,WT,Negative PBR1/4,8707.4
+5d,D4,4,WT,Positive PBR1/4,15780.7
+5d,E4,4,WT,Negative PBR2/4,13501.8
+5d,F4,4,WT,Positive PBR2/4,12352.1
+5d,G4,4,WT,Negative PBR3/4,6772.6
+5d,H4,4,WT,Positive PBR3/4,13336.4
+5d,I4,4,WT,Negative PBR2/3,8663.1
+5d,J4,4,WT,Positive PBR2/3,18033.5
+5d,C5,5,WT,Negative PBR1/4,4234.3
+5d,D5,5,WT,Positive PBR1/4,20495.8
+5d,E5,5,WT,Negative PBR2/4,9720.7
+5d,F5,5,WT,Positive PBR2/4,15527.8
+5d,G5,5,WT,Negative PBR3/4,4727.1
+5d,H5,5,WT,Positive PBR3/4,16324.0
+5d,I5,5,WT,Negative PBR2/3,7069.3
+5d,J5,5,WT,Positive PBR2/3,14952.3
+5d,C6,6,WT,Negative PBR1/4,6553.5
+5d,D6,6,WT,Positive PBR1/4,13938.4
+5d,E6,6,WT,Negative PBR2/4,7984.2
+5d,F6,6,WT,Positive PBR2/4,13640.0
+5d,G6,6,WT,Negative PBR3/4,7978.3
+5d,H6,6,WT,Positive PBR3/4,17152.1
+5d,I6,6,WT,Negative PBR2/3,10936.5
+5d,J6,6,WT,Positive PBR2/3,13372.4
+5d,C7,7,WT,Negative PBR1/4,12128.6
+5d,D7,7,WT,Positive PBR1/4,14085.4
+5d,E7,7,WT,Negative PBR2/4,7483.3
+5d,F7,7,WT,Positive PBR2/4,17291.5
+5d,G7,7,WT,Negative PBR3/4,10442.0
+5d,H7,7,WT,Positive PBR3/4,17343.6
+5d,I7,7,WT,Negative PBR2/3,8752.1
+5d,J7,7,WT,Positive PBR2/3,15932.1
+5d,C8,8,WT,Negative PBR1/4,1933.3
+5d,D8,8,WT,Positive PBR1/4,14448.9
+5d,E8,8,WT,Negative PBR2/4,7783.7
+5d,F8,8,WT,Positive PBR2/4,12239.1
+5d,G8,8,WT,Negative PBR3/4,3622.3
+5d,H8,8,WT,Positive PBR3/4,11524.3
+5d,I8,8,WT,Negative PBR2/3,12897.7
+5d,J8,8,WT,Positive PBR2/3,18055.5
+5d,C9,9,WT,Negative PBR1/4,6927.7
+5d,D9,9,WT,Positive PBR1/4,9345.1
+5d,E9,9,WT,Negative PBR2/4,5711.7
+5d,F9,9,WT,Positive PBR2/4,15876.5
+5d,G9,9,WT,Negative PBR3/4,6335.4
+5d,H9,9,WT,Positive PBR3/4,12663.9
+5d,I9,9,WT,Negative PBR2/3,5290.8
+5d,J9,9,WT,Positive PBR2/3,12757.1
+5d,C10,10,WT,Negative PBR1/4,11164.8
+5d,D10,10,WT,Positive PBR1/4,15065.4
+5d,E10,10,WT,Negative PBR2/4,7762.0
+5d,F10,10,WT,Positive PBR2/4,14856.6
+5d,G10,10,WT,Negative PBR3/4,8089.9
+5d,H10,10,WT,Positive PBR3/4,9746.3
+5d,I10,10,WT,Negative PBR2/3,9034.7
+5d,J10,10,WT,Positive PBR2/3,15728.6
+5d,C11,11,WT,Negative PBR1/4,5833.1
+5d,D11,11,WT,Positive PBR1/4,9986.5
+5d,E11,11,WT,Negative PBR2/4,8696.7
+5d,F11,11,WT,Positive PBR2/4,13683.9
+5d,G11,11,WT,Negative PBR3/4,10125.3
+5d,H11,11,WT,Positive PBR3/4,13403.6
+5d,I11,11,WT,Negative PBR2/3,8118.4
+5d,J11,11,WT,Positive PBR2/3,18857.9
+5d,C12,12,WT,Negative PBR1/4,6302.8
+5d,D12,12,WT,Positive PBR1/4,12930.8
+5d,E12,12,WT,Negative PBR2/4,9448.9
+5d,F12,12,WT,Positive PBR2/4,16939.8
+5d,G12,12,WT,Negative PBR3/4,8957.2
+5d,H12,12,WT,Positive PBR3/4,15040.3
+5d,I12,12,WT,Negative PBR2/3,8699.9
+5d,J12,12,WT,Positive PBR2/3,11208.6
+5d,C13,13,WT,Negative PBR1/4,7763.2
+5d,D13,13,WT,Positive PBR1/4,17107.2
+5d,E13,13,WT,Negative PBR2/4,9449.2
+5d,F13,13,WT,Positive PBR2/4,15700.2
+5d,G13,13,WT,Negative PBR3/4,8813.7
+5d,H13,13,WT,Positive PBR3/4,13668.0
+5d,I13,13,WT,Negative PBR2/3,11989.8
+5d,J13,13,WT,Positive PBR2/3,12626.9
+5d,C14,14,WT,Negative PBR1/4,11728.5
+5d,D14,14,WT,Positive PBR1/4,12162.0
+5d,E14,14,WT,Negative PBR2/4,7312.8
+5d,F14,14,WT,Positive PBR2/4,11487.6
+5d,G14,14,WT,Negative PBR3/4,7439.2
+5d,H14,14,WT,Positive PBR3/4,18827.1
+5d,I14,14,WT,Negative PBR2/3,9463.3
+5d,J14,14,WT,Positive PBR2/3,12505.4
+5d,C15,15,WT,Negative PBR1/4,6402.7
+5d,D15,15,WT,Positive PBR1/4,15253.1
+5d,E15,15,WT,Negative PBR2/4,4459.8
+5d,F15,15,WT,Positive PBR2/4,15600.5
+5d,G15,15,WT,Negative PBR3/4,9204.7
+5d,H15,15,WT,Positive PBR3/4,12985.4
+5d,I15,15,WT,Negative PBR2/3,5131.2
+5d,J15,15,WT,Positive PBR2/3,13604.2
+5d,C16,16,WT,Negative PBR1/4,6890.0
+5d,D16,16,WT,Positive PBR1/4,16531.8
+5d,E16,16,WT,Negative PBR2/4,6327.2
+5d,F16,16,WT,Positive PBR2/4,17437.5
+5d,G16,16,WT,Negative PBR3/4,10535.8
+5d,H16,16,WT,Positive PBR3/4,11278.7
+5d,I16,16,WT,Negative PBR2/3,9333.8
+5d,J16,16,WT,Positive PBR2/3,13475.1
+5d,C17,17,WT,Negative PBR1/4,6914.1
+5d,D17,17,WT,Positive PBR1/4,14696.9
+5d,E17,17,WT,Negative PBR2/4,12030.5
+5d,F17,17,WT,Positive PBR2/4,13673.9
+5d,G17,17,WT,Negative PBR3/4,3727.5
+5d,H17,17,WT,Positive PBR3/4,15421.3
+5d,I17,17,WT,Negative PBR2/3,6961.0
+5d,J17,17,WT,Positive PBR2/3,14752.0
+5d,C18,18,WT,Negative PBR1/4,13514.8
+5d,D18,18,WT,Positive PBR1/4,10572.6
+5d,E18,18,WT,Negative PBR2/4,10240.1
+5d,F18,18,WT,Positive PBR2/4,13378.4
+5d,G18,18,WT,Negative PBR3/4,9821.3
+5d,H18,18,WT,Positive PBR3/4,14374.8
+5d,I18,18,WT,Negative PBR2/3,6816.6
+5d,J18,18,WT,Positive PBR2/3,11949.1
+5d,C19,19,WT,Negative PBR1/4,13467.0
+5d,D19,19,WT,Positive PBR1/4,13168.8
+5d,E19,19,WT,Negative PBR2/4,8924.0
+5d,F19,19,WT,Positive PBR2/4,12325.9
+5d,G19,19,WT,Negative PBR3/4,7753.1
+5d,H19,19,WT,Positive PBR3/4,15374.1
+5d,I19,19,WT,Negative PBR2/3,10614.6
+5d,J19,19,WT,Positive PBR2/3,12443.3
+5d,C20,20,WT,Negative PBR1/4,10510.1
+5d,D20,20,WT,Positive PBR1/4,18898.5
+5d,E20,20,WT,Negative PBR2/4,6096.8
+5d,F20,20,WT,Positive PBR2/4,13966.0
+5d,G20,20,WT,Negative PBR3/4,6675.0
+5d,H20,20,WT,Positive PBR3/4,14759.5
+5d,I20,20,WT,Negative PBR2/3,6494.2
+5d,J20,20,WT,Positive PBR2/3,14753.2
+5d,C21,21,WT,Negative PBR1/4,8965.5
+5d,D21,21,WT,Positive PBR1/4,8937.4
+5d,E21,21,WT,Negative PBR2/4,8009.1
+5d,F21,21,WT,Positive PBR2/4,15715.5
+5d,G21,21,WT,Negative PBR3/4,1892.3
+5d,H21,21,WT,Positive PBR3/4,14609.4
+5d,I21,21,WT,Negative PBR2/3,7050.7
+5d,J21,21,WT,Positive PBR2/3,14387.3
+5d,C22,22,WT,Negative PBR1/4,9843.4
+5d,D22,22,WT,Positive PBR1/4,13310.5
+5d,E22,22,WT,Negative PBR2/4,4860.8
+5d,F22,22,WT,Positive PBR2/4,11955.8
+5d,G22,22,WT,Negative PBR3/4,4549.1
+5d,H22,22,WT,Positive PBR3/4,8694.3
+5d,I22,22,WT,Negative PBR2/3,8081.0
+5d,J22,22,WT,Positive PBR2/3,16185.2
+5d,C23,23,WT,Negative PBR1/4,11726.8
+5d,D23,23,WT,Positive PBR1/4,12619.7
+5d,E23,23,WT,Negative PBR2/4,6620.2
+5d,F23,23,WT,Positive PBR2/4,10634.1
+5d,G23,23,WT,Negative PBR3/4,12245.1
+5d,H23,23,WT,Positive PBR3/4,12184.7
+5d,I23,23,WT,Negative PBR2/3,10365.5
+5d,J23,23,WT,Positive PBR2/3,15023.4
+5d,C24,24,WT,Negative PBR1/4,5660.4
+5d,D24,24,WT,Positive PBR1/4,14301.9
+5d,E24,24,WT,Negative PBR2/4,7387.0
+5d,F24,24,WT,Positive PBR2/4,13060.6
+5d,G24,24,WT,Negative PBR3/4,6278.6
+5d,H24,24,WT,Positive PBR3/4,12524.2
+5d,I24,24,WT,Negative PBR2/3,9454.0
+5d,J24,24,WT,Positive PBR2/3,15929.6
+5d,C25,25,WT,Negative PBR1/4,10939.6
+5d,D25,25,WT,Positive PBR1/4,15870.5
+5d,E25,25,WT,Negative PBR2/4,7095.9
+5d,F25,25,WT,Positive PBR2/4,10550.7
+5d,G25,25,WT,Negative PBR3/4,5288.1
+5d,H25,25,WT,Positive PBR3/4,13130.1
+5d,I25,25,WT,Negative PBR2/3,7414.0
+5d,J25,25,WT,Positive PBR2/3,11142.6
+5d,C26,26,WT,Negative PBR1/4,4865.3
+5d,D26,26,WT,Positive PBR1/4,18021.7
+5d,E26,26,WT,Negative PBR2/4,10391.5
+5d,F26,26,WT,Positive PBR2/4,15308.0
+5d,G26,26,WT,Negative PBR3/4,6858.9
+5d,H26,26,WT,Positive PBR3/4,12879.0
+5d,I26,26,WT,Negative PBR2/3,7319.6
+5d,J26,26,WT,Positive PBR2/3,13041.5
+5d,C27,27,WT,Negative PBR1/4,6405.6
+5d,D27,27,WT,Positive PBR1/4,13324.4
+5d,E27,27,WT,Negative PBR2/4,4453.2
+5d,F27,27,WT,Positive PBR2/4,12933.3
+5d,G27,27,WT,Negative PBR3/4,6137.1
+5d,H27,27,WT,Positive PBR3/4,15032.0
+5d,I27,27,WT,Negative PBR2/3,5099.7
+5d,J27,27,WT,Positive PBR2/3,18620.9
+5d,C28,28,WT,Negative PBR1/4,10267.8
+5d,D28,28,WT,Positive PBR1/4,16030.9
+5d,E28,28,WT,Negative PBR2/4,5836.4
+5d,F28,28,WT,Positive PBR2/4,9611.5
+5d,G28,28,WT,Negative PBR3/4,8310.9
+5d,H28,28,WT,Positive PBR3/4,15502.2
+5d,I28,28,WT,Negative PBR2/3,6100.4
+5d,J28,28,WT,Positive PBR2/3,14980.2
+5d,C29,29,WT,Negative PBR1/4,4428.3
+5d,D29,29,WT,Positive PBR1/4,15249.4
+5d,E29,29,WT,Negative PBR2/4,4563.3
+5d,F29,29,WT,Positive PBR2/4,13128.5
+5d,G29,29,WT,Negative PBR3/4,11792.4
+5d,H29,29,WT,Positive PBR3/4,11170.9
+5d,I29,29,WT,Negative PBR2/3,6364.0
+5d,J29,29,WT,Positive PBR2/3,15868.5
+5d,C30,30,WT,Negative PBR1/4,7649.8
+5d,D30,30,WT,Positive PBR1/4,15185.9
+5d,E30,30,WT,Negative PBR2/4,4906.6
+5d,F30,30,WT,Positive PBR2/4,13518.5
+5d,G30,30,WT,Negative PBR3/4,6533.5
+5d,H30,30,WT,Positive PBR3/4,15717.0
+5d,I30,30,WT,Negative PBR2/3,7626.8
+5d,J30,30,WT,Positive PBR2/3,14681.8
+5d,C31,31,WT,Negative PBR1/4,5845.6
+5d,D31,31,WT,Positive PBR1/4,12590.2
+5d,E31,31,WT,Negative PBR2/4,8310.1
+5d,F31,31,WT,Positive PBR2/4,15122.8
+5d,G31,31,WT,Negative PBR3/4,8385.7
+5d,H31,31,WT,Positive PBR3/4,15464.4
+5d,I31,31,WT,Negative PBR2/3,12966.9
+5d,J31,31,WT,Positive PBR2/3,15063.3
+5d,C32,32,WT,Negative PBR1/4,7361.0
+5d,D32,32,WT,Positive PBR1/4,11506.7
+5d,E32,32,WT,Negative PBR2/4,3998.9
+5d,F32,32,WT,Positive PBR2/4,13636.6
+5d,G32,32,WT,Negative PBR3/4,5131.9
+5d,H32,32,WT,Positive PBR3/4,15164.4
+5d,I32,32,WT,Negative PBR2/3,6311.3
+5d,J32,32,WT,Positive PBR2/3,13422.7
+5d,C33,33,WT,Negative PBR1/4,1003.5
+5d,D33,33,WT,Positive PBR1/4,11249.9
+5d,E33,33,WT,Negative PBR2/4,9884.7
+5d,F33,33,WT,Positive PBR2/4,18671.8
+5d,G33,33,WT,Negative PBR3/4,11800.4
+5d,H33,33,WT,Positive PBR3/4,10455.3
+5d,I33,33,WT,Negative PBR2/3,7260.4
+5d,J33,33,WT,Positive PBR2/3,22928.9
+5d,C34,34,WT,Negative PBR1/4,3571.2
+5d,D34,34,WT,Positive PBR1/4,12108.9
+5d,E34,34,WT,Negative PBR2/4,7383.0
+5d,F34,34,WT,Positive PBR2/4,12703.2
+5d,G34,34,WT,Negative PBR3/4,8472.6
+5d,H34,34,WT,Positive PBR3/4,15101.5
+5d,I34,34,WT,Negative PBR2/3,2869.0
+5d,J34,34,WT,Positive PBR2/3,13009.6
+5d,C35,35,DB,Negative PBR1/4,6250.3
+5d,D35,35,DB,Positive PBR1/4,14804.2
+5d,E35,35,DB,Negative PBR2/4,8172.0
+5d,F35,35,DB,Positive PBR2/4,13844.0
+5d,G35,35,DB,Negative PBR3/4,5295.5
+5d,H35,35,DB,Positive PBR3/4,14206.5
+5d,I35,35,DB,Negative PBR2/3,9501.4
+5d,J35,35,DB,Positive PBR2/3,13904.2
+5d,C36,36,DB,Negative PBR1/4,10318.7
+5d,D36,36,DB,Positive PBR1/4,15902.4
+5d,E36,36,DB,Negative PBR2/4,8806.4
+5d,F36,36,DB,Positive PBR2/4,13742.7
+5d,G36,36,DB,Negative PBR3/4,10260.8
+5d,H36,36,DB,Positive PBR3/4,16402.2
+5d,I36,36,DB,Negative PBR2/3,4056.4
+5d,J36,36,DB,Positive PBR2/3,7937.9
+5d,C37,37,DB,Negative PBR1/4,7565.9
+5d,D37,37,DB,Positive PBR1/4,14808.7
+5d,E37,37,DB,Negative PBR2/4,6914.6
+5d,F37,37,DB,Positive PBR2/4,13293.4
+5d,G37,37,DB,Negative PBR3/4,11000.0
+5d,H37,37,DB,Positive PBR3/4,18460.9
+5d,I37,37,DB,Negative PBR2/3,5733.5
+5d,J37,37,DB,Positive PBR2/3,16765.7
+5d,C38,38,DB,Negative PBR1/4,8007.1
+5d,D38,38,DB,Positive PBR1/4,12627.6
+5d,E38,38,DB,Negative PBR2/4,10581.2
+5d,F38,38,DB,Positive PBR2/4,14356.1
+5d,G38,38,DB,Negative PBR3/4,8403.6
+5d,H38,38,DB,Positive PBR3/4,17970.2
+5d,I38,38,DB,Negative PBR2/3,10605.8
+5d,J38,38,DB,Positive PBR2/3,12619.4
+5d,C39,39,DB,Negative PBR1/4,9720.6
+5d,D39,39,DB,Positive PBR1/4,18514.9
+5d,E39,39,DB,Negative PBR2/4,7514.1
+5d,F39,39,DB,Positive PBR2/4,15353.1
+5d,G39,39,DB,Negative PBR3/4,3901.5
+5d,H39,39,DB,Positive PBR3/4,14281.6
+5d,I39,39,DB,Negative PBR2/3,2737.7
+5d,J39,39,DB,Positive PBR2/3,13848.0
+5d,C40,40,DB,Negative PBR1/4,5801.2
+5d,D40,40,DB,Positive PBR1/4,17797.2
+5d,E40,40,DB,Negative PBR2/4,9485.2
+5d,F40,40,DB,Positive PBR2/4,17350.2
+5d,G40,40,DB,Negative PBR3/4,12462.9
+5d,H40,40,DB,Positive PBR3/4,13995.3
+5d,I40,40,DB,Negative PBR2/3,8239.8
+5d,J40,40,DB,Positive PBR2/3,12679.9
+5d,C41,41,DB,Negative PBR1/4,8709.1
+5d,D41,41,DB,Positive PBR1/4,13115.0
+5d,E41,41,DB,Negative PBR2/4,7502.2
+5d,F41,41,DB,Positive PBR2/4,10076.9
+5d,G41,41,DB,Negative PBR3/4,8775.3
+5d,H41,41,DB,Positive PBR3/4,15579.9
+5d,I41,41,DB,Negative PBR2/3,10002.3
+5d,J41,41,DB,Positive PBR2/3,13653.3
+5d,C42,42,DB,Negative PBR1/4,5986.6
+5d,D42,42,DB,Positive PBR1/4,11941.4
+5d,E42,42,DB,Negative PBR2/4,8727.2
+5d,F42,42,DB,Positive PBR2/4,12724.1
+5d,G42,42,DB,Negative PBR3/4,10926.1
+5d,H42,42,DB,Positive PBR3/4,11212.4
+5d,I42,42,DB,Negative PBR2/3,11813.6
+5d,J42,42,DB,Positive PBR2/3,13289.4
+5d,C43,43,DB,Negative PBR1/4,3680.8
+5d,D43,43,DB,Positive PBR1/4,14325.5
+5d,E43,43,DB,Negative PBR2/4,8699.2
+5d,F43,43,DB,Positive PBR2/4,12880.6
+5d,G43,43,DB,Negative PBR3/4,6622.8
+5d,H43,43,DB,Positive PBR3/4,10373.3
+5d,I43,43,DB,Negative PBR2/3,5699.8
+5d,J43,43,DB,Positive PBR2/3,13892.4
+5d,C44,44,DB,Negative PBR1/4,7022.8
+5d,D44,44,DB,Positive PBR1/4,17168.2
+5d,E44,44,DB,Negative PBR2/4,8624.9
+5d,F44,44,DB,Positive PBR2/4,16344.6
+5d,G44,44,DB,Negative PBR3/4,7003.4
+5d,H44,44,DB,Positive PBR3/4,12818.7
+5d,I44,44,DB,Negative PBR2/3,6439.9
+5d,J44,44,DB,Positive PBR2/3,13868.0
+5d,C45,45,DB,Negative PBR1/4,9434.5
+5d,D45,45,DB,Positive PBR1/4,14831.9
+5d,E45,45,DB,Negative PBR2/4,5564.2
+5d,F45,45,DB,Positive PBR2/4,13108.3
+5d,G45,45,DB,Negative PBR3/4,8276.1
+5d,H45,45,DB,Positive PBR3/4,17051.4
+5d,I45,45,DB,Negative PBR2/3,12511.1
+5d,J45,45,DB,Positive PBR2/3,13614.5
+5d,C46,46,DB,Negative PBR1/4,8846.5
+5d,D46,46,DB,Positive PBR1/4,15391.4
+5d,E46,46,DB,Negative PBR2/4,9089.7
+5d,F46,46,DB,Positive PBR2/4,9262.1
+5d,G46,46,DB,Negative PBR3/4,10783.5
+5d,H46,46,DB,Positive PBR3/4,13172.2
+5d,I46,46,DB,Negative PBR2/3,7937.3
+5d,J46,46,DB,Positive PBR2/3,13580.3
+5d,C47,47,DB,Negative PBR1/4,7970.4
+5d,D47,47,DB,Positive PBR1/4,13469.8
+5d,E47,47,DB,Negative PBR2/4,7202.6
+5d,F47,47,DB,Positive PBR2/4,14219.3
+5d,G47,47,DB,Negative PBR3/4,8357.5
+5d,H47,47,DB,Positive PBR3/4,17756.5
+5d,I47,47,DB,Negative PBR2/3,6159.3
+5d,J47,47,DB,Positive PBR2/3,17271.3
+5d,C48,48,DB,Negative PBR1/4,13980.9
+5d,D48,48,DB,Positive PBR1/4,15140.7
+5d,E48,48,DB,Negative PBR2/4,9576.2
+5d,F48,48,DB,Positive PBR2/4,13915.8
+5d,G48,48,DB,Negative PBR3/4,4857.9
+5d,H48,48,DB,Positive PBR3/4,7029.7
+5d,I48,48,DB,Negative PBR2/3,6206.3
+5d,J48,48,DB,Positive PBR2/3,16203.5
+5d,C49,49,DB,Negative PBR1/4,9032.3
+5d,D49,49,DB,Positive PBR1/4,17861.4
+5d,E49,49,DB,Negative PBR2/4,2618.8
+5d,F49,49,DB,Positive PBR2/4,14449.4
+5d,G49,49,DB,Negative PBR3/4,8655.0
+5d,H49,49,DB,Positive PBR3/4,10032.0
+5d,I49,49,DB,Negative PBR2/3,5568.6
+5d,J49,49,DB,Positive PBR2/3,16218.6
+5d,C50,50,TET,Negative PBR1/4,10446.8
+5d,D50,50,TET,Positive PBR1/4,13400.8
+5d,E50,50,TET,Negative PBR2/4,4337.2
+5d,F50,50,TET,Positive PBR2/4,11399.6
+5d,G50,50,TET,Negative PBR3/4,12073.8
+5d,H50,50,TET,Positive PBR3/4,13690.8
+5d,I50,50,TET,Negative PBR2/3,6900.8
+5d,J50,50,TET,Positive PBR2/3,12168.9
+5d,C51,51,TET,Negative PBR1/4,13595.4
+5d,D51,51,TET,Positive PBR1/4,14358.3
+5d,E51,51,TET,Negative PBR2/4,8908.6
+5d,F51,51,TET,Positive PBR2/4,18297.6
+5d,G51,51,TET,Negative PBR3/4,8164.5
+5d,H51,51,TET,Positive PBR3/4,16220.5
+5d,I51,51,TET,Negative PBR2/3,10720.6
+5d,J51,51,TET,Positive PBR2/3,17142.1
+5d,C52,52,TET,Negative PBR1/4,4764.8
+5d,D52,52,TET,Positive PBR1/4,14634.5
+5d,E52,52,TET,Negative PBR2/4,12657.3
+5d,F52,52,TET,Positive PBR2/4,13190.4
+5d,G52,52,TET,Negative PBR3/4,8323.5
+5d,H52,52,TET,Positive PBR3/4,13825.9
+5d,I52,52,TET,Negative PBR2/3,10219.4
+5d,J52,52,TET,Positive PBR2/3,16829.1
+5d,C53,53,TET,Negative PBR1/4,5403.0
+5d,D53,53,TET,Positive PBR1/4,14709.3
+5d,E53,53,TET,Negative PBR2/4,10087.6
+5d,F53,53,TET,Positive PBR2/4,13529.3
+5d,G53,53,TET,Negative PBR3/4,4843.6
+5d,H53,53,TET,Positive PBR3/4,13760.9
+5d,I53,53,TET,Negative PBR2/3,5064.3
+5d,J53,53,TET,Positive PBR2/3,12616.5
+5d,C54,54,TET,Negative PBR1/4,12359.3
+5d,D54,54,TET,Positive PBR1/4,10470.3
+5d,E54,54,TET,Negative PBR2/4,6293.9
+5d,F54,54,TET,Positive PBR2/4,11750.0
+5d,G54,54,TET,Negative PBR3/4,4492.5
+5d,H54,54,TET,Positive PBR3/4,13695.6
+5d,I54,54,TET,Negative PBR2/3,8536.5
+5d,J54,54,TET,Positive PBR2/3,17809.6
+5d,C55,55,TET,Negative PBR1/4,6004.8
+5d,D55,55,TET,Positive PBR1/4,9307.8
+5d,E55,55,TET,Negative PBR2/4,3769.9
+5d,F55,55,TET,Positive PBR2/4,11672.5
+5d,G55,55,TET,Negative PBR3/4,6405.8
+5d,H55,55,TET,Positive PBR3/4,9592.8
+5d,I55,55,TET,Negative PBR2/3,6994.6
+5d,J55,55,TET,Positive PBR2/3,12291.9
+5d,C56,56,TET,Negative PBR1/4,8074.2
+5d,D56,56,TET,Positive PBR1/4,11450.9
+5d,E56,56,TET,Negative PBR2/4,9856.7
+5d,F56,56,TET,Positive PBR2/4,10943.2
+5d,G56,56,TET,Negative PBR3/4,7183.7
+5d,H56,56,TET,Positive PBR3/4,16895.2
+5d,I56,56,TET,Negative PBR2/3,9956.1
+5d,J56,56,TET,Positive PBR2/3,9394.9
+5d,C57,57,TET,Negative PBR1/4,10673.3
+5d,D57,57,TET,Positive PBR1/4,14419.9
+5d,E57,57,TET,Negative PBR2/4,7798.5
+5d,F57,57,TET,Positive PBR2/4,13016.7
+5d,G57,57,TET,Negative PBR3/4,8260.2
+5d,H57,57,TET,Positive PBR3/4,12293.1
+5d,I57,57,TET,Negative PBR2/3,7609.1
+5d,J57,57,TET,Positive PBR2/3,16753.8
+5d,C58,58,TET,Negative PBR1/4,10226.8
+5d,D58,58,TET,Positive PBR1/4,15384.6
+5d,E58,58,TET,Negative PBR2/4,9476.8
+5d,F58,58,TET,Positive PBR2/4,11606.0
+5d,G58,58,TET,Negative PBR3/4,8414.9
+5d,H58,58,TET,Positive PBR3/4,16723.8
+5d,I58,58,TET,Negative PBR2/3,8928.8
+5d,J58,58,TET,Positive PBR2/3,13701.2
+5d,C59,59,TET,Negative PBR1/4,12387.2
+5d,D59,59,TET,Positive PBR1/4,12673.3
+5d,E59,59,TET,Negative PBR2/4,8288.2
+5d,F59,59,TET,Positive PBR2/4,19141.2
+5d,G59,59,TET,Negative PBR3/4,12004.8
+5d,H59,59,TET,Positive PBR3/4,13823.7
+5d,I59,59,TET,Negative PBR2/3,7603.5
+5d,J59,59,TET,Positive PBR2/3,16442.3
+5d,C60,60,TET,Negative PBR1/4,11739.1
+5d,D60,60,TET,Positive PBR1/4,17443.1
+5d,E60,60,TET,Negative PBR2/4,8074.1
+5d,F60,60,TET,Positive PBR2/4,9278.8
+5d,G60,60,TET,Negative PBR3/4,8146.7
+5d,H60,60,TET,Positive PBR3/4,16670.4
+5d,I60,60,TET,Negative PBR2/3,2532.3
+5d,J60,60,TET,Positive PBR2/3,12114.5
+5d,C61,61,TET,Negative PBR1/4,10673.5
+5d,D61,61,TET,Positive PBR1/4,13642.1
+5d,E61,61,TET,Negative PBR2/4,15396.6
+5d,F61,61,TET,Positive PBR2/4,11179.2
+5d,G61,61,TET,Negative PBR3/4,10661.1
+5d,H61,61,TET,Positive PBR3/4,14858.1
+5d,I61,61,TET,Negative PBR2/3,8117.5
+5d,J61,61,TET,Positive PBR2/3,10845.6
+5d,C62,62,TET,Negative PBR1/4,6068.2
+5d,D62,62,TET,Positive PBR1/4,14050.8
+5d,E62,62,TET,Negative PBR2/4,7984.7
+5d,F62,62,TET,Positive PBR2/4,12996.5
+5d,G62,62,TET,Negative PBR3/4,7901.7
+5d,H62,62,TET,Positive PBR3/4,13733.3
+5d,I62,62,TET,Negative PBR2/3,4820.6
+5d,J62,62,TET,Positive PBR2/3,17079.7
+5d,C63,63,TET,Negative PBR1/4,9987.2
+5d,D63,63,TET,Positive PBR1/4,13515.1
+5d,E63,63,TET,Negative PBR2/4,7601.9
+5d,F63,63,TET,Positive PBR2/4,15683.7
+5d,G63,63,TET,Negative PBR3/4,11622.3
+5d,H63,63,TET,Positive PBR3/4,14565.7
+5d,I63,63,TET,Negative PBR2/3,9867.8
+5d,J63,63,TET,Positive PBR2/3,10481.8
+5d,C64,64,TET,Negative PBR1/4,8785.7
+5d,D64,64,TET,Positive PBR1/4,14335.1
+5d,E64,64,TET,Negative PBR2/4,7696.4
+5d,F64,64,TET,Positive PBR2/4,12965.6
+5d,G64,64,TET,Negative PBR3/4,3324.0
+5d,H64,64,TET,Positive PBR3/4,10317.6
+5d,I64,64,TET,Negative PBR2/3,6300.4
+5d,J64,64,TET,Positive PBR2/3,10097.4
+5d,C65,65,TET,Negative PBR1/4,4684.3
+5d,D65,65,TET,Positive PBR1/4,15761.2
+5d,E65,65,TET,Negative PBR2/4,6541.2
+5d,F65,65,TET,Positive PBR2/4,15689.9
+5d,G65,65,TET,Negative PBR3/4,6503.2
+5d,H65,65,TET,Positive PBR3/4,14015.1
+5d,I65,65,TET,Negative PBR2/3,6487.5
+5d,J65,65,TET,Positive PBR2/3,9186.0
+5d,C66,66,TET,Negative PBR1/4,11543.2
+5d,D66,66,TET,Positive PBR1/4,15664.1
+5d,E66,66,TET,Negative PBR2/4,10475.3
+5d,F66,66,TET,Positive PBR2/4,11533.0
+5d,G66,66,TET,Negative PBR3/4,10457.6
+5d,H66,66,TET,Positive PBR3/4,18290.1
+5d,I66,66,TET,Negative PBR2/3,7977.7
+5d,J66,66,TET,Positive PBR2/3,7013.8
+5d,C67,67,TET,Negative PBR1/4,10018.1
+5d,D67,67,TET,Positive PBR1/4,11753.9
+5d,E67,67,TET,Negative PBR2/4,7115.6
+5d,F67,67,TET,Positive PBR2/4,14148.2
+5d,G67,67,TET,Negative PBR3/4,7571.0
+5d,H67,67,TET,Positive PBR3/4,17270.5
+5d,I67,67,TET,Negative PBR2/3,9444.5
+5d,J67,67,TET,Positive PBR2/3,11402.2
+5d,C68,68,TET,Negative PBR1/4,8113.7
+5d,D68,68,TET,Positive PBR1/4,17809.2
+5d,E68,68,TET,Negative PBR2/4,9589.9
+5d,F68,68,TET,Positive PBR2/4,18360.1
+5d,G68,68,TET,Negative PBR3/4,10328.8
+5d,H68,68,TET,Positive PBR3/4,11537.4
+5d,I68,68,TET,Negative PBR2/3,7575.6
+5d,J68,68,TET,Positive PBR2/3,8576.5
+5d,C69,69,TET,Negative PBR1/4,7417.3
+5d,D69,69,TET,Positive PBR1/4,11262.4
+5d,E69,69,TET,Negative PBR2/4,8711.5
+5d,F69,69,TET,Positive PBR2/4,11580.6
+5d,G69,69,TET,Negative PBR3/4,8962.7
+5d,H69,69,TET,Positive PBR3/4,15264.2
+5d,I69,69,TET,Negative PBR2/3,12105.5
+5d,J69,69,TET,Positive PBR2/3,13911.0
+5d,C70,70,TET,Negative PBR1/4,5004.2
+5d,D70,70,TET,Positive PBR1/4,14198.1
+5d,E70,70,TET,Negative PBR2/4,11047.5
+5d,F70,70,TET,Positive PBR2/4,15048.9
+5d,G70,70,TET,Negative PBR3/4,10364.7
+5d,H70,70,TET,Positive PBR3/4,14619.9
+5d,I70,70,TET,Negative PBR2/3,12122.0
+5d,J70,70,TET,Positive PBR2/3,8409.0
+5d,C71,71,TET,Negative PBR1/4,8498.8
+5d,D71,71,TET,Positive PBR1/4,13314.0
+5d,E71,71,TET,Negative PBR2/4,9050.4
+5d,F71,71,TET,Positive PBR2/4,14517.3
+5d,G71,71,TET,Negative PBR3/4,9532.7
+5d,H71,71,TET,Positive PBR3/4,16043.0
+5d,I71,71,TET,Negative PBR2/3,12288.7
+5d,J71,71,TET,Positive PBR2/3,11264.3
+5d,C72,72,Other,Negative PBR1/4,9171.1
+5d,D72,72,Other,Positive PBR1/4,11377.5
+5d,E72,72,Other,Negative PBR2/4,4966.5
+5d,F72,72,Other,Positive PBR2/4,8371.2
+5d,G72,72,Other,Negative PBR3/4,9684.1
+5d,H72,72,Other,Positive PBR3/4,14235.4
+5d,I72,72,Other,Negative PBR2/3,7414.2
+5d,J72,72,Other,Positive PBR2/3,19830.2
+5d,C73,73,Other,Negative PBR1/4,5922.1
+5d,D73,73,Other,Positive PBR1/4,13812.2
+5d,E73,73,Other,Negative PBR2/4,4683.8
+5d,F73,73,Other,Positive PBR2/4,12527.6
+5d,G73,73,Other,Negative PBR3/4,11731.1
+5d,H73,73,Other,Positive PBR3/4,13416.2
+5d,I73,73,Other,Negative PBR2/3,4295.1
+5d,J73,73,Other,Positive PBR2/3,14862.8
+5d,C74,74,Other,Negative PBR1/4,10905.5
+5d,D74,74,Other,Positive PBR1/4,12148.0
+5d,E74,74,Other,Negative PBR2/4,11520.9
+5d,F74,74,Other,Positive PBR2/4,16827.9
+5d,G74,74,Other,Negative PBR3/4,10466.2
+5d,H74,74,Other,Positive PBR3/4,17326.6
+5d,I74,74,Other,Negative PBR2/3,11050.2
+5d,J74,74,Other,Positive PBR2/3,14132.0
+5d,C75,75,Other,Negative PBR1/4,5257.0
+5d,D75,75,Other,Positive PBR1/4,14182.3
+5d,E75,75,Other,Negative PBR2/4,6478.2
+5d,F75,75,Other,Positive PBR2/4,14337.7
+5d,G75,75,Other,Negative PBR3/4,10484.5
+5d,H75,75,Other,Positive PBR3/4,14541.0
+5d,I75,75,Other,Negative PBR2/3,6959.1
+5d,J75,75,Other,Positive PBR2/3,9948.1
+5d,C76,76,Other,Negative PBR1/4,2692.2
+5d,D76,76,Other,Positive PBR1/4,15007.7
+5d,E76,76,Other,Negative PBR2/4,4698.5
+5d,F76,76,Other,Positive PBR2/4,10969.3
+5d,G76,76,Other,Negative PBR3/4,8051.0
+5d,H76,76,Other,Positive PBR3/4,17138.7
+5d,I76,76,Other,Negative PBR2/3,8095.4
+5d,J76,76,Other,Positive PBR2/3,13386.0
+5d,C77,77,Other,Negative PBR1/4,10599.3
+5d,D77,77,Other,Positive PBR1/4,17679.8
+5d,E77,77,Other,Negative PBR2/4,6326.0
+5d,F77,77,Other,Positive PBR2/4,15726.9
+5d,G77,77,Other,Negative PBR3/4,6545.4
+5d,H77,77,Other,Positive PBR3/4,16436.0
+5d,I77,77,Other,Negative PBR2/3,9570.8
+5d,J77,77,Other,Positive PBR2/3,14120.3
+5d,C78,78,Other,Negative PBR1/4,6991.6
+5d,D78,78,Other,Positive PBR1/4,14768.5
+5d,E78,78,Other,Negative PBR2/4,11161.6
+5d,F78,78,Other,Positive PBR2/4,12802.2
+5d,G78,78,Other,Negative PBR3/4,6351.1
+5d,H78,78,Other,Positive PBR3/4,13188.8
+5d,I78,78,Other,Negative PBR2/3,3988.9
+5d,J78,78,Other,Positive PBR2/3,9987.0
+5d,C79,79,Other,Negative PBR1/4,7684.9
+5d,D79,79,Other,Positive PBR1/4,12471.9
+5d,E79,79,Other,Negative PBR2/4,4449.5
+5d,F79,79,Other,Positive PBR2/4,14900.1
+5d,G79,79,Other,Negative PBR3/4,9877.4
+5d,H79,79,Other,Positive PBR3/4,13582.5
+5d,I79,79,Other,Negative PBR2/3,12072.8
+5d,J79,79,Other,Positive PBR2/3,14315.5
+5d,C80,80,Other,Negative PBR1/4,5906.2
+5d,D80,80,Other,Positive PBR1/4,13021.0
+5d,E80,80,Other,Negative PBR2/4,5833.8
+5d,F80,80,Other,Positive PBR2/4,14942.3
+5d,G80,80,Other,Negative PBR3/4,1903.8
+5d,H80,80,Other,Positive PBR3/4,18824.6
+5d,I80,80,Other,Negative PBR2/3,10187.4
+5d,J80,80,Other,Positive PBR2/3,16978.1
+5d,C81,81,Other,Negative PBR1/4,3985.1
+5d,D81,81,Other,Positive PBR1/4,14349.9
+5d,E81,81,Other,Negative PBR2/4,6333.0
+5d,F81,81,Other,Positive PBR2/4,11203.3
+5d,G81,81,Other,Negative PBR3/4,4732.1
+5d,H81,81,Other,Positive PBR3/4,14478.7
+5d,I81,81,Other,Negative PBR2/3,8880.7
+5d,J81,81,Other,Positive PBR2/3,13129.4
+5d,C82,82,Other,Negative PBR1/4,11138.1
+5d,D82,82,Other,Positive PBR1/4,14233.7
+5d,E82,82,Other,Negative PBR2/4,4872.0
+5d,F82,82,Other,Positive PBR2/4,15974.6
+5d,G82,82,Other,Negative PBR3/4,5591.9
+5d,H82,82,Other,Positive PBR3/4,12103.4
+5d,I82,82,Other,Negative PBR2/3,10227.3
+5d,J82,82,Other,Positive PBR2/3,13506.9
+5d,C83,83,Other,Negative PBR1/4,6277.8
+5d,D83,83,Other,Positive PBR1/4,17649.0
+5d,E83,83,Other,Negative PBR2/4,5039.2
+5d,F83,83,Other,Positive PBR2/4,11481.2
+5d,G83,83,Other,Negative PBR3/4,7380.9
+5d,H83,83,Other,Positive PBR3/4,10999.9
+5d,I83,83,Other,Negative PBR2/3,9392.4
+5d,J83,83,Other,Positive PBR2/3,8894.8
+5d,C84,84,Other,Negative PBR1/4,12152.4
+5d,D84,84,Other,Positive PBR1/4,17488.4
+5d,E84,84,Other,Negative PBR2/4,4204.7
+5d,F84,84,Other,Positive PBR2/4,10735.5
+5d,G84,84,Other,Negative PBR3/4,1421.4
+5d,H84,84,Other,Positive PBR3/4,16435.3
+5d,I84,84,Other,Negative PBR2/3,8292.1
+5d,J84,84,Other,Positive PBR2/3,10501.9
+5d,C85,85,Other,Negative PBR1/4,10018.3
+5d,D85,85,Other,Positive PBR1/4,13102.7
+5d,E85,85,Other,Negative PBR2/4,6847.0
+5d,F85,85,Other,Positive PBR2/4,11792.9
+5d,G85,85,Other,Negative PBR3/4,11146.8
+5d,H85,85,Other,Positive PBR3/4,14400.7
+5d,I85,85,Other,Negative PBR2/3,7230.6
+5d,J85,85,Other,Positive PBR2/3,16644.2
+5d,C86,86,Other,Negative PBR1/4,7213.1
+5d,D86,86,Other,Positive PBR1/4,12628.4
+5d,E86,86,Other,Negative PBR2/4,7112.7
+5d,F86,86,Other,Positive PBR2/4,13134.8
+5d,G86,86,Other,Negative PBR3/4,9500.4
+5d,H86,86,Other,Positive PBR3/4,12019.8
+5d,I86,86,Other,Negative PBR2/3,6152.1
+5d,J86,86,Other,Positive PBR2/3,12346.1
+5d,C87,87,Other,Negative PBR1/4,5285.2
+5d,D87,87,Other,Positive PBR1/4,7607.4
+5d,E87,87,Other,Negative PBR2/4,6293.7
+5d,F87,87,Other,Positive PBR2/4,14273.5
+5d,G87,87,Other,Negative PBR3/4,12961.5
+5d,H87,87,Other,Positive PBR3/4,15686.5
+5d,I87,87,Other,Negative PBR2/3,8718.0
+5d,J87,87,Other,Positive PBR2/3,11675.7
+5d,C88,88,Other,Negative PBR1/4,6168.8
+5d,D88,88,Other,Positive PBR1/4,12627.7
+5d,E88,88,Other,Negative PBR2/4,3865.8
+5d,F88,88,Other,Positive PBR2/4,12068.5
+5d,G88,88,Other,Negative PBR3/4,10655.5
+5d,H88,88,Other,Positive PBR3/4,14399.4
+5d,I88,88,Other,Negative PBR2/3,8903.0
+5d,J88,88,Other,Positive PBR2/3,12268.5
+5d,C89,89,Other,Negative PBR1/4,4968.7
+5d,D89,89,Other,Positive PBR1/4,11554.9
+5d,E89,89,Other,Negative PBR2/4,11133.3
+5d,F89,89,Other,Positive PBR2/4,15862.0
+5d,G89,89,Other,Negative PBR3/4,10575.9
+5d,H89,89,Other,Positive PBR3/4,9848.8
+5d,I89,89,Other,Negative PBR2/3,10708.0
+5d,J89,89,Other,Positive PBR2/3,13856.3
+5d,C90,90,Other,Negative PBR1/4,13217.8
+5d,D90,90,Other,Positive PBR1/4,13112.9
+5d,E90,90,Other,Negative PBR2/4,4677.3
+5d,F90,90,Other,Positive PBR2/4,14628.7
+5d,G90,90,Other,Negative PBR3/4,13626.7
+5d,H90,90,Other,Positive PBR3/4,15471.7
+5d,I90,90,Other,Negative PBR2/3,8501.7
+5d,J90,90,Other,Positive PBR2/3,11104.0
+5d,C91,91,Other,Negative PBR1/4,8411.1
+5d,D91,91,Other,Positive PBR1/4,14979.0
+5d,E91,91,Other,Negative PBR2/4,8695.1
+5d,F91,91,Other,Positive PBR2/4,12263.0
+5d,G91,91,Other,Negative PBR3/4,6572.6
+5d,H91,91,Other,Positive PBR3/4,17333.0
+5d,I91,91,Other,Negative PBR2/3,5867.0
+5d,J91,91,Other,Positive PBR2/3,14316.3
+5d,C92,92,Other,Negative PBR1/4,10875.5
+5d,D92,92,Other,Positive PBR1/4,14443.0
+5d,E92,92,Other,Negative PBR2/4,5313.1
+5d,F92,92,Other,Positive PBR2/4,16222.5
+5d,G92,92,Other,Negative PBR3/4,4241.4
+5d,H92,92,Other,Positive PBR3/4,20399.6
+5d,I92,92,Other,Negative PBR2/3,4059.4
+5d,J92,92,Other,Positive PBR2/3,10600.0
+5d,C93,93,Other,Negative PBR1/4,4831.6
+5d,D93,93,Other,Positive PBR1/4,13925.1
+5d,E93,93,Other,Negative PBR2/4,9670.8
+5d,F93,93,Other,Positive PBR2/4,16902.7
+5d,G93,93,Other,Negative PBR3/4,7419.1
+5d,H93,93,Other,Positive PBR3/4,14087.3
+5d,I93,93,Other,Negative PBR2/3,7681.1
+5d,J93,93,Other,Positive PBR2/3,15935.0
+5d,C94,94,Other,Negative PBR1/4,8452.6
+5d,D94,94,Other,Positive PBR1/4,14499.0
+5d,E94,94,Other,Negative PBR2/4,10389.6
+5d,F94,94,Other,Positive PBR2/4,13753.3
+5d,G94,94,Other,Negative PBR3/4,5937.5
+5d,H94,94,Other,Positive PBR3/4,14581.6
+5d,I94,94,Other,Negative PBR2/3,7931.4
+5d,J94,94,Other,Positive PBR2/3,11357.4
+5d,C95,95,Other,Negative PBR1/4,10944.7
+5d,D95,95,Other,Positive PBR1/4,13684.7
+5d,E95,95,Other,Negative PBR2/4,5806.0
+5d,F95,95,Other,Positive PBR2/4,13462.5
+5d,G95,95,Other,Negative PBR3/4,7357.9
+5d,H95,95,Other,Positive PBR3/4,18016.5
+5d,I95,95,Other,Negative PBR2/3,7754.8
+5d,J95,95,Other,Positive PBR2/3,17300.7
+5d,C96,96,Other,Negative PBR1/4,7162.5
+5d,D96,96,Other,Positive PBR1/4,14492.5
+5d,E96,96,Other,Negative PBR2/4,3190.7
+5d,F96,96,Other,Positive PBR2/4,9565.6
+5d,G96,96,Other,Negative PBR3/4,5374.5
+5d,H96,96,Other,Positive PBR3/4,14421.8
+5d,I96,96,Other,Negative PBR2/3,4173.7
+5d,J96,96,Other,Positive PBR2/3,13974.9
+5d,C97,97,Other,Negative PBR1/4,10577.8
+5d,D97,97,Other,Positive PBR1/4,5922.4
+5d,E97,97,Other,Negative PBR2/4,9739.5
+5d,F97,97,Other,Positive PBR2/4,12981.2
+5d,G97,97,Other,Negative PBR3/4,9419.7
+5d,H97,97,Other,Positive PBR3/4,14688.4
+5d,I97,97,Other,Negative PBR2/3,10686.2
+5d,J97,97,Other,Positive PBR2/3,11885.9
+5d,C98,98,Other,Negative PBR1/4,5288.6
+5d,D98,98,Other,Positive PBR1/4,13326.8
+5d,E98,98,Other,Negative PBR2/4,12689.5
+5d,F98,98,Other,Positive PBR2/4,13271.2
+5d,G98,98,Other,Negative PBR3/4,9282.5
+5d,H98,98,Other,Positive PBR3/4,12423.5
+5d,I98,98,Other,Negative PBR2/3,10681.6
+5d,J98,98,Other,Positive PBR2/3,16278.7
+5d,C99,99,Other,Negative PBR1/4,4591.3
+5d,D99,99,Other,Positive PBR1/4,13722.9
+5d,E99,99,Other,Negative PBR2/4,9039.2
+5d,F99,99,Other,Positive PBR2/4,14613.4
+5d,G99,99,Other,Negative PBR3/4,7932.7
+5d,H99,99,Other,Positive PBR3/4,10514.1
+5d,I99,99,Other,Negative PBR2/3,5941.8
+5d,J99,99,Other,Positive PBR2/3,10563.8
+5d,C100,100,Other,Negative PBR1/4,8948.5
+5d,D100,100,Other,Positive PBR1/4,13146.8
+5d,E100,100,Other,Negative PBR2/4,8401.4
+5d,F100,100,Other,Positive PBR2/4,13578.9
+5d,G100,100,Other,Negative PBR3/4,8779.0
+5d,H100,100,Other,Positive PBR3/4,16281.7
+5d,I100,100,Other,Negative PBR2/3,10015.0
+5d,J100,100,Other,Positive PBR2/3,12632.3
+5d,C101,101,Other,Negative PBR1/4,7052.1
+5d,D101,101,Other,Positive PBR1/4,13455.1
+5d,E101,101,Other,Negative PBR2/4,10049.4
+5d,F101,101,Other,Positive PBR2/4,14610.1
+5d,G101,101,Other,Negative PBR3/4,7644.9
+5d,H101,101,Other,Positive PBR3/4,10816.1
+5d,I101,101,Other,Negative PBR2/3,10382.1
+5d,J101,101,Other,Positive PBR2/3,13999.8
+5e,A2,2,,Integrated_Optical_Density_of_HIF1a,11.99
+5e,B2,2,,Integrated_Optical_Density_of_CRMP4,11.62
+5e,A3,3,,Integrated_Optical_Density_of_HIF1a,9.45
+5e,B3,3,,Integrated_Optical_Density_of_CRMP4,8.32
+5e,A4,4,,Integrated_Optical_Density_of_HIF1a,12.59
+5e,B4,4,,Integrated_Optical_Density_of_CRMP4,8.72
+5e,A5,5,,Integrated_Optical_Density_of_HIF1a,16.09
+5e,B5,5,,Integrated_Optical_Density_of_CRMP4,12.39
+5e,A6,6,,Integrated_Optical_Density_of_HIF1a,9.06
+5e,B6,6,,Integrated_Optical_Density_of_CRMP4,9.36
+5e,A7,7,,Integrated_Optical_Density_of_HIF1a,9.06
+5e,B7,7,,Integrated_Optical_Density_of_CRMP4,11.05
+5e,A8,8,,Integrated_Optical_Density_of_HIF1a,16.32
+5e,B8,8,,Integrated_Optical_Density_of_CRMP4,12.43
+5e,A9,9,,Integrated_Optical_Density_of_HIF1a,13.07
+5e,B9,9,,Integrated_Optical_Density_of_CRMP4,10.64
+5e,A10,10,,Integrated_Optical_Density_of_HIF1a,8.12
+5e,B10,10,,Integrated_Optical_Density_of_CRMP4,8.01
+5e,A11,11,,Integrated_Optical_Density_of_HIF1a,12.17
+5e,B11,11,,Integrated_Optical_Density_of_CRMP4,7.82
+5e,A12,12,,Integrated_Optical_Density_of_HIF1a,8.15
+5e,B12,12,,Integrated_Optical_Density_of_CRMP4,8.73
+5e,A13,13,,Integrated_Optical_Density_of_HIF1a,8.14
+5e,B13,13,,Integrated_Optical_Density_of_CRMP4,11.08
+5e,A14,14,,Integrated_Optical_Density_of_HIF1a,10.97
+5e,B14,14,,Integrated_Optical_Density_of_CRMP4,10.63
+5e,A15,15,,Integrated_Optical_Density_of_HIF1a,2.35
+5e,B15,15,,Integrated_Optical_Density_of_CRMP4,5.84
+5e,A16,16,,Integrated_Optical_Density_of_HIF1a,3.1
+5e,B16,16,,Integrated_Optical_Density_of_CRMP4,8.59
+5e,A17,17,,Integrated_Optical_Density_of_HIF1a,7.75
+5e,B17,17,,Integrated_Optical_Density_of_CRMP4,10.13
+5e,A18,18,,Integrated_Optical_Density_of_HIF1a,5.95
+5e,B18,18,,Integrated_Optical_Density_of_CRMP4,7.4
+5e,A19,19,,Integrated_Optical_Density_of_HIF1a,11.26
+5e,B19,19,,Integrated_Optical_Density_of_CRMP4,10.59
+5e,A20,20,,Integrated_Optical_Density_of_HIF1a,6.37
+5e,B20,20,,Integrated_Optical_Density_of_CRMP4,9.2
+5e,A21,21,,Integrated_Optical_Density_of_HIF1a,4.35
+5e,B21,21,,Integrated_Optical_Density_of_CRMP4,6.53
+5e,A22,22,,Integrated_Optical_Density_of_HIF1a,15.86
+5e,B22,22,,Integrated_Optical_Density_of_CRMP4,12.11
+5e,A23,23,,Integrated_Optical_Density_of_HIF1a,9.1
+5e,B23,23,,Integrated_Optical_Density_of_CRMP4,10.78
+5e,A24,24,,Integrated_Optical_Density_of_HIF1a,10.27
+5e,B24,24,,Integrated_Optical_Density_of_CRMP4,12.02
+5e,A25,25,,Integrated_Optical_Density_of_HIF1a,4.3
+5e,B25,25,,Integrated_Optical_Density_of_CRMP4,10.47
+5e,A26,26,,Integrated_Optical_Density_of_HIF1a,7.82
+5e,B26,26,,Integrated_Optical_Density_of_CRMP4,6.98
+5e,A27,27,,Integrated_Optical_Density_of_HIF1a,10.44
+5e,B27,27,,Integrated_Optical_Density_of_CRMP4,8.42
+5e,A28,28,,Integrated_Optical_Density_of_HIF1a,5.4
+5e,B28,28,,Integrated_Optical_Density_of_CRMP4,9.78
+5e,A29,29,,Integrated_Optical_Density_of_HIF1a,11.5
+5e,B29,29,,Integrated_Optical_Density_of_CRMP4,11.3
+5e,A30,30,,Integrated_Optical_Density_of_HIF1a,7.6
+5e,B30,30,,Integrated_Optical_Density_of_CRMP4,10.33
+5e,A31,31,,Integrated_Optical_Density_of_HIF1a,8.83
+5e,B31,31,,Integrated_Optical_Density_of_CRMP4,16.64
+5e,A32,32,,Integrated_Optical_Density_of_HIF1a,7.59
+5e,B32,32,,Integrated_Optical_Density_of_CRMP4,10.43
+5e,A33,33,,Integrated_Optical_Density_of_HIF1a,17.41
+5e,B33,33,,Integrated_Optical_Density_of_CRMP4,13.9
+5e,A34,34,,Integrated_Optical_Density_of_HIF1a,9.95
+5e,B34,34,,Integrated_Optical_Density_of_CRMP4,11.7
+5e,A35,35,,Integrated_Optical_Density_of_HIF1a,5.77
+5e,B35,35,,Integrated_Optical_Density_of_CRMP4,10.11
+5e,A36,36,,Integrated_Optical_Density_of_HIF1a,13.29
+5e,B36,36,,Integrated_Optical_Density_of_CRMP4,10.26
+5e,A37,37,,Integrated_Optical_Density_of_HIF1a,5.12
+5e,B37,37,,Integrated_Optical_Density_of_CRMP4,10.15
+5e,A38,38,,Integrated_Optical_Density_of_HIF1a,10.84
+5e,B38,38,,Integrated_Optical_Density_of_CRMP4,8.82
+5e,A39,39,,Integrated_Optical_Density_of_HIF1a,2.16
+5e,B39,39,,Integrated_Optical_Density_of_CRMP4,7.61
+5e,A40,40,,Integrated_Optical_Density_of_HIF1a,4.69
+5e,B40,40,,Integrated_Optical_Density_of_CRMP4,7.8
+5e,A41,41,,Integrated_Optical_Density_of_HIF1a,10.79
+5e,B41,41,,Integrated_Optical_Density_of_CRMP4,10.34
+5e,A42,42,,Integrated_Optical_Density_of_HIF1a,12.95
+5e,B42,42,,Integrated_Optical_Density_of_CRMP4,14.9
+5e,A43,43,,Integrated_Optical_Density_of_HIF1a,10.69
+5e,B43,43,,Integrated_Optical_Density_of_CRMP4,6.81
+5e,A44,44,,Integrated_Optical_Density_of_HIF1a,9.54
+5e,B44,44,,Integrated_Optical_Density_of_CRMP4,11.12
+5e,A45,45,,Integrated_Optical_Density_of_HIF1a,8.8
+5e,B45,45,,Integrated_Optical_Density_of_CRMP4,6.8
+5e,A46,46,,Integrated_Optical_Density_of_HIF1a,4.09
+5e,B46,46,,Integrated_Optical_Density_of_CRMP4,7.67
+5e,A47,47,,Integrated_Optical_Density_of_HIF1a,7.12
+5e,B47,47,,Integrated_Optical_Density_of_CRMP4,11.24
+5e,A48,48,,Integrated_Optical_Density_of_HIF1a,8.16
+5e,B48,48,,Integrated_Optical_Density_of_CRMP4,9.66
+5e,A49,49,,Integrated_Optical_Density_of_HIF1a,14.23
+5e,B49,49,,Integrated_Optical_Density_of_CRMP4,9.12
+5e,A50,50,,Integrated_Optical_Density_of_HIF1a,11.37
+5e,B50,50,,Integrated_Optical_Density_of_CRMP4,9.06
+5e,A51,51,,Integrated_Optical_Density_of_HIF1a,2.95
+5e,B51,51,,Integrated_Optical_Density_of_CRMP4,9.46
+5e,A52,52,,Integrated_Optical_Density_of_HIF1a,11.3
+5e,B52,52,,Integrated_Optical_Density_of_CRMP4,9.01
+5e,A53,53,,Integrated_Optical_Density_of_HIF1a,8.46
+5e,B53,53,,Integrated_Optical_Density_of_CRMP4,10.0
+5e,A54,54,,Integrated_Optical_Density_of_HIF1a,7.29
+5e,B54,54,,Integrated_Optical_Density_of_CRMP4,9.41
+5e,A55,55,,Integrated_Optical_Density_of_HIF1a,12.45
+5e,B55,55,,Integrated_Optical_Density_of_CRMP4,9.44
+5e,A56,56,,Integrated_Optical_Density_of_HIF1a,14.12
+5e,B56,56,,Integrated_Optical_Density_of_CRMP4,14.89
+5e,A57,57,,Integrated_Optical_Density_of_HIF1a,13.73
+5e,B57,57,,Integrated_Optical_Density_of_CRMP4,12.07
+5e,A58,58,,Integrated_Optical_Density_of_HIF1a,6.64
+5e,B58,58,,Integrated_Optical_Density_of_CRMP4,5.52
+5e,A59,59,,Integrated_Optical_Density_of_HIF1a,8.76
+5e,B59,59,,Integrated_Optical_Density_of_CRMP4,10.03
+5e,A60,60,,Integrated_Optical_Density_of_HIF1a,11.33
+5e,B60,60,,Integrated_Optical_Density_of_CRMP4,9.14
+5e,A61,61,,Integrated_Optical_Density_of_HIF1a,13.9
+5e,B61,61,,Integrated_Optical_Density_of_CRMP4,12.51
+5e,A62,62,,Integrated_Optical_Density_of_HIF1a,8.08
+5e,B62,62,,Integrated_Optical_Density_of_CRMP4,8.09
+5e,A63,63,,Integrated_Optical_Density_of_HIF1a,9.26
+5e,B63,63,,Integrated_Optical_Density_of_CRMP4,9.61
+5e,A64,64,,Integrated_Optical_Density_of_HIF1a,5.57
+5e,B64,64,,Integrated_Optical_Density_of_CRMP4,9.8
+5e,A65,65,,Integrated_Optical_Density_of_HIF1a,5.22
+5e,B65,65,,Integrated_Optical_Density_of_CRMP4,10.36
+5e,A66,66,,Integrated_Optical_Density_of_HIF1a,13.25
+5e,B66,66,,Integrated_Optical_Density_of_CRMP4,8.65
+5e,A67,67,,Integrated_Optical_Density_of_HIF1a,15.42
+5e,B67,67,,Integrated_Optical_Density_of_CRMP4,10.75
+5e,A68,68,,Integrated_Optical_Density_of_HIF1a,9.71
+5e,B68,68,,Integrated_Optical_Density_of_CRMP4,9.07
+5e,A69,69,,Integrated_Optical_Density_of_HIF1a,14.01
+5e,B69,69,,Integrated_Optical_Density_of_CRMP4,9.83
+5e,A70,70,,Integrated_Optical_Density_of_HIF1a,11.45
+5e,B70,70,,Integrated_Optical_Density_of_CRMP4,13.54
+5e,A71,71,,Integrated_Optical_Density_of_HIF1a,7.42
+5e,B71,71,,Integrated_Optical_Density_of_CRMP4,10.08
+5e,A72,72,,Integrated_Optical_Density_of_HIF1a,11.45
+5e,B72,72,,Integrated_Optical_Density_of_CRMP4,8.09
+5e,A73,73,,Integrated_Optical_Density_of_HIF1a,16.15
+5e,B73,73,,Integrated_Optical_Density_of_CRMP4,13.19
+5e,A74,74,,Integrated_Optical_Density_of_HIF1a,9.86
+5e,B74,74,,Integrated_Optical_Density_of_CRMP4,13.78
+5e,A75,75,,Integrated_Optical_Density_of_HIF1a,16.26
+5e,B75,75,,Integrated_Optical_Density_of_CRMP4,13.42
+5e,A76,76,,Integrated_Optical_Density_of_HIF1a,0.5
+5e,B76,76,,Integrated_Optical_Density_of_CRMP4,4.89
+5e,A77,77,,Integrated_Optical_Density_of_HIF1a,13.29
+5e,B77,77,,Integrated_Optical_Density_of_CRMP4,9.95
+5e,A78,78,,Integrated_Optical_Density_of_HIF1a,10.35
+5e,B78,78,,Integrated_Optical_Density_of_CRMP4,12.37
+5e,A79,79,,Integrated_Optical_Density_of_HIF1a,8.8
+5e,B79,79,,Integrated_Optical_Density_of_CRMP4,8.43
+5e,A80,80,,Integrated_Optical_Density_of_HIF1a,10.37
+5e,B80,80,,Integrated_Optical_Density_of_CRMP4,10.89
+5e,A81,81,,Integrated_Optical_Density_of_HIF1a,2.05
+5e,B81,81,,Integrated_Optical_Density_of_CRMP4,9.41
+5e,A82,82,,Integrated_Optical_Density_of_HIF1a,9.12
+5e,B82,82,,Integrated_Optical_Density_of_CRMP4,8.11
+5e,A83,83,,Integrated_Optical_Density_of_HIF1a,11.43
+5e,B83,83,,Integrated_Optical_Density_of_CRMP4,10.25
+5e,A84,84,,Integrated_Optical_Density_of_HIF1a,15.91
+5e,B84,84,,Integrated_Optical_Density_of_CRMP4,5.64
+5e,A85,85,,Integrated_Optical_Density_of_HIF1a,7.93
+5e,B85,85,,Integrated_Optical_Density_of_CRMP4,7.64
+5e,A86,86,,Integrated_Optical_Density_of_HIF1a,6.77
+5e,B86,86,,Integrated_Optical_Density_of_CRMP4,8.74
+5e,A87,87,,Integrated_Optical_Density_of_HIF1a,7.99
+5e,B87,87,,Integrated_Optical_Density_of_CRMP4,7.25
+5e,A88,88,,Integrated_Optical_Density_of_HIF1a,13.66
+5e,B88,88,,Integrated_Optical_Density_of_CRMP4,13.85
+5e,A89,89,,Integrated_Optical_Density_of_HIF1a,11.32
+5e,B89,89,,Integrated_Optical_Density_of_CRMP4,7.75
+5e,A90,90,,Integrated_Optical_Density_of_HIF1a,7.88
+5e,B90,90,,Integrated_Optical_Density_of_CRMP4,8.68
+5e,A91,91,,Integrated_Optical_Density_of_HIF1a,12.05
+5e,B91,91,,Integrated_Optical_Density_of_CRMP4,10.75
+5e,A92,92,,Integrated_Optical_Density_of_HIF1a,10.39
+5e,B92,92,,Integrated_Optical_Density_of_CRMP4,12.69
+5e,A93,93,,Integrated_Optical_Density_of_HIF1a,13.87
+5e,B93,93,,Integrated_Optical_Density_of_CRMP4,8.38
+5e,A94,94,,Integrated_Optical_Density_of_HIF1a,7.19
+5e,B94,94,,Integrated_Optical_Density_of_CRMP4,11.39
+5e,A95,95,,Integrated_Optical_Density_of_HIF1a,8.69
+5e,B95,95,,Integrated_Optical_Density_of_CRMP4,9.69
+5e,A96,96,,Integrated_Optical_Density_of_HIF1a,8.43
+5e,B96,96,,Integrated_Optical_Density_of_CRMP4,7.84
+5e,A97,97,,Integrated_Optical_Density_of_HIF1a,4.15
+5e,B97,97,,Integrated_Optical_Density_of_CRMP4,9.37
+5e,A98,98,,Integrated_Optical_Density_of_HIF1a,11.18
+5e,B98,98,,Integrated_Optical_Density_of_CRMP4,10.65
+5e,A99,99,,Integrated_Optical_Density_of_HIF1a,11.04
+5e,B99,99,,Integrated_Optical_Density_of_CRMP4,9.18
+5e,A100,100,,Integrated_Optical_Density_of_HIF1a,10.02
+5e,B100,100,,Integrated_Optical_Density_of_CRMP4,10.13
+5e,A101,101,,Integrated_Optical_Density_of_HIF1a,9.06
+5e,B101,101,,Integrated_Optical_Density_of_CRMP4,9.07
+5e,A102,102,,Integrated_Optical_Density_of_HIF1a,4.34
+5e,B102,102,,Integrated_Optical_Density_of_CRMP4,8.79
+5e,A103,103,,Integrated_Optical_Density_of_HIF1a,8.32
+5e,B103,103,,Integrated_Optical_Density_of_CRMP4,10.77
+5e,A104,104,,Integrated_Optical_Density_of_HIF1a,8.63
+5e,B104,104,,Integrated_Optical_Density_of_CRMP4,12.51
+5e,A105,105,,Integrated_Optical_Density_of_HIF1a,6.79
+5e,B105,105,,Integrated_Optical_Density_of_CRMP4,6.97
+5e,A106,106,,Integrated_Optical_Density_of_HIF1a,9.35
+5e,B106,106,,Integrated_Optical_Density_of_CRMP4,13.68
+5e,A107,107,,Integrated_Optical_Density_of_HIF1a,11.62
+5e,B107,107,,Integrated_Optical_Density_of_CRMP4,6.89
+5e,A108,108,,Integrated_Optical_Density_of_HIF1a,17.54
+5e,B108,108,,Integrated_Optical_Density_of_CRMP4,11.61
+5e,A109,109,,Integrated_Optical_Density_of_HIF1a,10.7
+5e,B109,109,,Integrated_Optical_Density_of_CRMP4,11.23
+5e,A110,110,,Integrated_Optical_Density_of_HIF1a,11.03
+5e,B110,110,,Integrated_Optical_Density_of_CRMP4,10.76
+5e,A111,111,,Integrated_Optical_Density_of_HIF1a,9.7
+5e,B111,111,,Integrated_Optical_Density_of_CRMP4,8.8
+5e,A112,112,,Integrated_Optical_Density_of_HIF1a,2.32
+5e,B112,112,,Integrated_Optical_Density_of_CRMP4,7.71
+5e,A113,113,,Integrated_Optical_Density_of_HIF1a,9.89
+5e,B113,113,,Integrated_Optical_Density_of_CRMP4,9.09
+5e,A114,114,,Integrated_Optical_Density_of_HIF1a,10.24
+5e,B114,114,,Integrated_Optical_Density_of_CRMP4,9.0
+5e,A115,115,,Integrated_Optical_Density_of_HIF1a,19.85
+5e,B115,115,,Integrated_Optical_Density_of_CRMP4,13.99
+5e,A116,116,,Integrated_Optical_Density_of_HIF1a,9.23
+5e,B116,116,,Integrated_Optical_Density_of_CRMP4,10.45
+5e,A117,117,,Integrated_Optical_Density_of_HIF1a,11.21
+5e,B117,117,,Integrated_Optical_Density_of_CRMP4,9.05
+5e,A118,118,,Integrated_Optical_Density_of_HIF1a,9.86
+5e,B118,118,,Integrated_Optical_Density_of_CRMP4,11.58
+5e,A119,119,,Integrated_Optical_Density_of_HIF1a,5.33
+5e,B119,119,,Integrated_Optical_Density_of_CRMP4,9.38
+5e,A120,120,,Integrated_Optical_Density_of_HIF1a,14.57
+5e,B120,120,,Integrated_Optical_Density_of_CRMP4,12.61
+5e,A121,121,,Integrated_Optical_Density_of_HIF1a,13.01
+5e,B121,121,,Integrated_Optical_Density_of_CRMP4,11.89
+5e,A122,122,,Integrated_Optical_Density_of_HIF1a,13.16
+5e,B122,122,,Integrated_Optical_Density_of_CRMP4,9.3
+5e,A123,123,,Integrated_Optical_Density_of_HIF1a,6.36
+5e,B123,123,,Integrated_Optical_Density_of_CRMP4,8.08
+5e,A124,124,,Integrated_Optical_Density_of_HIF1a,15.61
+5e,B124,124,,Integrated_Optical_Density_of_CRMP4,12.75
+5e,A125,125,,Integrated_Optical_Density_of_HIF1a,4.39
+5e,B125,125,,Integrated_Optical_Density_of_CRMP4,9.7
+5e,A126,126,,Integrated_Optical_Density_of_HIF1a,12.35
+5e,B126,126,,Integrated_Optical_Density_of_CRMP4,10.55
+5e,A127,127,,Integrated_Optical_Density_of_HIF1a,18.76
+5e,B127,127,,Integrated_Optical_Density_of_CRMP4,12.4
+5e,A128,128,,Integrated_Optical_Density_of_HIF1a,6.04
+5e,B128,128,,Integrated_Optical_Density_of_CRMP4,11.31
+5e,A129,129,,Integrated_Optical_Density_of_HIF1a,7.73
+5e,B129,129,,Integrated_Optical_Density_of_CRMP4,8.37
+5e,A130,130,,Integrated_Optical_Density_of_HIF1a,10.4
+5e,B130,130,,Integrated_Optical_Density_of_CRMP4,11.08
+5e,A131,131,,Integrated_Optical_Density_of_HIF1a,7.99
+5e,B131,131,,Integrated_Optical_Density_of_CRMP4,9.13
+5e,A132,132,,Integrated_Optical_Density_of_HIF1a,3.8
+5e,B132,132,,Integrated_Optical_Density_of_CRMP4,8.06
+5e,A133,133,,Integrated_Optical_Density_of_HIF1a,10.27
+5e,B133,133,,Integrated_Optical_Density_of_CRMP4,12.05
+5e,A134,134,,Integrated_Optical_Density_of_HIF1a,5.75
+5e,B134,134,,Integrated_Optical_Density_of_CRMP4,10.42
+5e,A135,135,,Integrated_Optical_Density_of_HIF1a,11.89
+5e,B135,135,,Integrated_Optical_Density_of_CRMP4,11.94
+5e,A136,136,,Integrated_Optical_Density_of_HIF1a,6.32
+5e,B136,136,,Integrated_Optical_Density_of_CRMP4,11.43
+5e,A137,137,,Integrated_Optical_Density_of_HIF1a,16.2
+5e,B137,137,,Integrated_Optical_Density_of_CRMP4,11.59
+5e,A138,138,,Integrated_Optical_Density_of_HIF1a,6.87
+5e,B138,138,,Integrated_Optical_Density_of_CRMP4,10.44
+5e,A139,139,,Integrated_Optical_Density_of_HIF1a,8.71
+5e,B139,139,,Integrated_Optical_Density_of_CRMP4,9.12
+5e,A140,140,,Integrated_Optical_Density_of_HIF1a,13.25
+5e,B140,140,,Integrated_Optical_Density_of_CRMP4,11.4
+5e,A141,141,,Integrated_Optical_Density_of_HIF1a,5.08
+5e,B141,141,,Integrated_Optical_Density_of_CRMP4,8.53
+5e,A142,142,,Integrated_Optical_Density_of_HIF1a,10.91
+5e,B142,142,,Integrated_Optical_Density_of_CRMP4,10.4
+5e,A143,143,,Integrated_Optical_Density_of_HIF1a,15.23
+5e,B143,143,,Integrated_Optical_Density_of_CRMP4,12.38
+5e,A144,144,,Integrated_Optical_Density_of_HIF1a,3.57
+5e,B144,144,,Integrated_Optical_Density_of_CRMP4,6.92
+5e,A145,145,,Integrated_Optical_Density_of_HIF1a,10.74
+5e,B145,145,,Integrated_Optical_Density_of_CRMP4,13.95
+5e,A146,146,,Integrated_Optical_Density_of_HIF1a,11.04
+5e,B146,146,,Integrated_Optical_Density_of_CRMP4,8.45
+5e,A147,147,,Integrated_Optical_Density_of_HIF1a,13.13
+5e,B147,147,,Integrated_Optical_Density_of_CRMP4,8.6
+5e,A148,148,,Integrated_Optical_Density_of_HIF1a,5.05
+5e,B148,148,,Integrated_Optical_Density_of_CRMP4,10.85
+5e,A149,149,,Integrated_Optical_Density_of_HIF1a,4.72
+5e,B149,149,,Integrated_Optical_Density_of_CRMP4,10.1
+5e,A150,150,,Integrated_Optical_Density_of_HIF1a,12.09
+5e,B150,150,,Integrated_Optical_Density_of_CRMP4,11.65
+5e,A151,151,,Integrated_Optical_Density_of_HIF1a,11.19
+5e,B151,151,,Integrated_Optical_Density_of_CRMP4,11.43
+5e,A152,152,,Integrated_Optical_Density_of_HIF1a,11.0
+5e,B152,152,,Integrated_Optical_Density_of_CRMP4,10.23
+5e,A153,153,,Integrated_Optical_Density_of_HIF1a,11.39
+5e,B153,153,,Integrated_Optical_Density_of_CRMP4,8.73
+5e,A154,154,,Integrated_Optical_Density_of_HIF1a,7.28
+5e,B154,154,,Integrated_Optical_Density_of_CRMP4,9.46
+5e,A155,155,,Integrated_Optical_Density_of_HIF1a,10.93
+5e,B155,155,,Integrated_Optical_Density_of_CRMP4,9.01
+5e,A156,156,,Integrated_Optical_Density_of_HIF1a,11.17
+5e,B156,156,,Integrated_Optical_Density_of_CRMP4,12.05
+5e,A157,157,,Integrated_Optical_Density_of_HIF1a,7.14
+5e,B157,157,,Integrated_Optical_Density_of_CRMP4,9.02
+5e,A158,158,,Integrated_Optical_Density_of_HIF1a,17.46
+5e,B158,158,,Integrated_Optical_Density_of_CRMP4,10.38
+5e,A159,159,,Integrated_Optical_Density_of_HIF1a,11.9
+5e,B159,159,,Integrated_Optical_Density_of_CRMP4,9.9
+5e,A160,160,,Integrated_Optical_Density_of_HIF1a,5.23
+5e,B160,160,,Integrated_Optical_Density_of_CRMP4,9.55
+5e,A161,161,,Integrated_Optical_Density_of_HIF1a,12.63
+5e,B161,161,,Integrated_Optical_Density_of_CRMP4,9.64
+5e,A162,162,,Integrated_Optical_Density_of_HIF1a,6.1
+5e,B162,162,,Integrated_Optical_Density_of_CRMP4,7.55
+5e,A163,163,,Integrated_Optical_Density_of_HIF1a,13.15
+5e,B163,163,,Integrated_Optical_Density_of_CRMP4,11.23
+5e,A164,164,,Integrated_Optical_Density_of_HIF1a,14.63
+5e,B164,164,,Integrated_Optical_Density_of_CRMP4,11.6
+5e,A165,165,,Integrated_Optical_Density_of_HIF1a,6.72
+5e,B165,165,,Integrated_Optical_Density_of_CRMP4,8.27
+5e,A166,166,,Integrated_Optical_Density_of_HIF1a,13.85
+5e,B166,166,,Integrated_Optical_Density_of_CRMP4,10.12
+5e,A167,167,,Integrated_Optical_Density_of_HIF1a,11.65
+5e,B167,167,,Integrated_Optical_Density_of_CRMP4,10.83
+5e,A168,168,,Integrated_Optical_Density_of_HIF1a,13.29
+5e,B168,168,,Integrated_Optical_Density_of_CRMP4,8.22
+5e,A169,169,,Integrated_Optical_Density_of_HIF1a,17.59
+5e,B169,169,,Integrated_Optical_Density_of_CRMP4,9.36
+5e,A170,170,,Integrated_Optical_Density_of_HIF1a,9.02
+5e,B170,170,,Integrated_Optical_Density_of_CRMP4,8.46
+5e,A171,171,,Integrated_Optical_Density_of_HIF1a,6.99
+5e,B171,171,,Integrated_Optical_Density_of_CRMP4,8.86
+5e,A172,172,,Integrated_Optical_Density_of_HIF1a,6.44
+5e,B172,172,,Integrated_Optical_Density_of_CRMP4,9.67
+5e,A173,173,,Integrated_Optical_Density_of_HIF1a,6.74
+5e,B173,173,,Integrated_Optical_Density_of_CRMP4,11.84
+5e,A174,174,,Integrated_Optical_Density_of_HIF1a,9.69
+5e,B174,174,,Integrated_Optical_Density_of_CRMP4,11.47
+5e,A175,175,,Integrated_Optical_Density_of_HIF1a,11.36
+5e,B175,175,,Integrated_Optical_Density_of_CRMP4,10.05
+5e,A176,176,,Integrated_Optical_Density_of_HIF1a,11.11
+5e,B176,176,,Integrated_Optical_Density_of_CRMP4,10.24
+5e,A177,177,,Integrated_Optical_Density_of_HIF1a,13.31
+5e,B177,177,,Integrated_Optical_Density_of_CRMP4,9.02
+5e,A178,178,,Integrated_Optical_Density_of_HIF1a,10.05
+5e,B178,178,,Integrated_Optical_Density_of_CRMP4,9.98
+5e,A179,179,,Integrated_Optical_Density_of_HIF1a,15.81
+5e,B179,179,,Integrated_Optical_Density_of_CRMP4,10.93
+5e,A180,180,,Integrated_Optical_Density_of_HIF1a,8.94
+5e,B180,180,,Integrated_Optical_Density_of_CRMP4,10.32
+5e,A181,181,,Integrated_Optical_Density_of_HIF1a,20.88
+5e,B181,181,,Integrated_Optical_Density_of_CRMP4,11.23
+5f,A2,2,,Integrated_Optical_Density_of_HIF1a,49.38
+5f,B2,2,,Integrated_Optical_Density_of_CRMP4,21.2
+5f,A3,3,,Integrated_Optical_Density_of_HIF1a,48.67
+5f,B3,3,,Integrated_Optical_Density_of_CRMP4,18.91
+5f,A4,4,,Integrated_Optical_Density_of_HIF1a,62.5
+5f,B4,4,,Integrated_Optical_Density_of_CRMP4,26.24
+5f,A5,5,,Integrated_Optical_Density_of_HIF1a,34.92
+5f,B5,5,,Integrated_Optical_Density_of_CRMP4,27.23
+5f,A6,6,,Integrated_Optical_Density_of_HIF1a,58.94
+5f,B6,6,,Integrated_Optical_Density_of_CRMP4,23.19
+5f,A7,7,,Integrated_Optical_Density_of_HIF1a,29.47
+5f,B7,7,,Integrated_Optical_Density_of_CRMP4,18.61
+5f,A8,8,,Integrated_Optical_Density_of_HIF1a,47.53
+5f,B8,8,,Integrated_Optical_Density_of_CRMP4,28.08
+5f,A9,9,,Integrated_Optical_Density_of_HIF1a,47.19
+5f,B9,9,,Integrated_Optical_Density_of_CRMP4,17.41
+5f,A10,10,,Integrated_Optical_Density_of_HIF1a,63.54
+5f,B10,10,,Integrated_Optical_Density_of_CRMP4,31.36
+5f,A11,11,,Integrated_Optical_Density_of_HIF1a,49.85
+5f,B11,11,,Integrated_Optical_Density_of_CRMP4,-1.36
+5f,A12,12,,Integrated_Optical_Density_of_HIF1a,42.64
+5f,B12,12,,Integrated_Optical_Density_of_CRMP4,12.38
+5f,A13,13,,Integrated_Optical_Density_of_HIF1a,66.48
+5f,B13,13,,Integrated_Optical_Density_of_CRMP4,42.51
+5f,A14,14,,Integrated_Optical_Density_of_HIF1a,69.33
+5f,B14,14,,Integrated_Optical_Density_of_CRMP4,26.83
+5f,A15,15,,Integrated_Optical_Density_of_HIF1a,41.73
+5f,B15,15,,Integrated_Optical_Density_of_CRMP4,-2.61
+5f,A16,16,,Integrated_Optical_Density_of_HIF1a,58.3
+5f,B16,16,,Integrated_Optical_Density_of_CRMP4,36.79
+5f,A17,17,,Integrated_Optical_Density_of_HIF1a,44.62
+5f,B17,17,,Integrated_Optical_Density_of_CRMP4,6.58
+5f,A18,18,,Integrated_Optical_Density_of_HIF1a,51.95
+5f,B18,18,,Integrated_Optical_Density_of_CRMP4,37.07
+5f,A19,19,,Integrated_Optical_Density_of_HIF1a,53.09
+5f,B19,19,,Integrated_Optical_Density_of_CRMP4,23.84
+5f,A20,20,,Integrated_Optical_Density_of_HIF1a,34.69
+5f,B20,20,,Integrated_Optical_Density_of_CRMP4,1.09
+5f,A21,21,,Integrated_Optical_Density_of_HIF1a,50.77
+5f,B21,21,,Integrated_Optical_Density_of_CRMP4,16.02
+5f,A22,22,,Integrated_Optical_Density_of_HIF1a,37.26
+5f,B22,22,,Integrated_Optical_Density_of_CRMP4,31.1
+5f,A23,23,,Integrated_Optical_Density_of_HIF1a,38.13
+5f,B23,23,,Integrated_Optical_Density_of_CRMP4,17.8
+5f,A24,24,,Integrated_Optical_Density_of_HIF1a,44.51
+5f,B24,24,,Integrated_Optical_Density_of_CRMP4,18.62
+5f,A25,25,,Integrated_Optical_Density_of_HIF1a,26.19
+5f,B25,25,,Integrated_Optical_Density_of_CRMP4,10.98
+5f,A26,26,,Integrated_Optical_Density_of_HIF1a,32.28
+5f,B26,26,,Integrated_Optical_Density_of_CRMP4,11.01
+5f,A27,27,,Integrated_Optical_Density_of_HIF1a,52.78
+5f,B27,27,,Integrated_Optical_Density_of_CRMP4,17.56
+5f,A28,28,,Integrated_Optical_Density_of_HIF1a,57.73
+5f,B28,28,,Integrated_Optical_Density_of_CRMP4,32.97
+5f,A29,29,,Integrated_Optical_Density_of_HIF1a,60.23
+5f,B29,29,,Integrated_Optical_Density_of_CRMP4,42.8
+5f,A30,30,,Integrated_Optical_Density_of_HIF1a,44.43
+5f,B30,30,,Integrated_Optical_Density_of_CRMP4,20.3
+5f,A31,31,,Integrated_Optical_Density_of_HIF1a,58.37
+5f,B31,31,,Integrated_Optical_Density_of_CRMP4,42.95
+5f,A32,32,,Integrated_Optical_Density_of_HIF1a,68.81
+5f,B32,32,,Integrated_Optical_Density_of_CRMP4,43.94
+5f,A33,33,,Integrated_Optical_Density_of_HIF1a,64.14
+5f,B33,33,,Integrated_Optical_Density_of_CRMP4,15.09
+5f,A34,34,,Integrated_Optical_Density_of_HIF1a,33.39
+5f,B34,34,,Integrated_Optical_Density_of_CRMP4,20.39
+5f,A35,35,,Integrated_Optical_Density_of_HIF1a,29.03
+5f,B35,35,,Integrated_Optical_Density_of_CRMP4,24.34
+5f,A36,36,,Integrated_Optical_Density_of_HIF1a,54.83
+5f,B36,36,,Integrated_Optical_Density_of_CRMP4,4.96
+5f,A37,37,,Integrated_Optical_Density_of_HIF1a,64.93
+5f,B37,37,,Integrated_Optical_Density_of_CRMP4,25.04
+5f,A38,38,,Integrated_Optical_Density_of_HIF1a,49.71
+5f,B38,38,,Integrated_Optical_Density_of_CRMP4,26.89
+5f,A39,39,,Integrated_Optical_Density_of_HIF1a,61.43
+5f,B39,39,,Integrated_Optical_Density_of_CRMP4,19.82
+5f,A40,40,,Integrated_Optical_Density_of_HIF1a,52.94
+5f,B40,40,,Integrated_Optical_Density_of_CRMP4,23.99
+5f,A41,41,,Integrated_Optical_Density_of_HIF1a,52.69
+5f,B41,41,,Integrated_Optical_Density_of_CRMP4,20.43
+5f,A42,42,,Integrated_Optical_Density_of_HIF1a,53.56
+5f,B42,42,,Integrated_Optical_Density_of_CRMP4,14.53
+5f,A43,43,,Integrated_Optical_Density_of_HIF1a,52.65
+5f,B43,43,,Integrated_Optical_Density_of_CRMP4,21.88
+5f,A44,44,,Integrated_Optical_Density_of_HIF1a,44.92
+5f,B44,44,,Integrated_Optical_Density_of_CRMP4,14.62
+5f,A45,45,,Integrated_Optical_Density_of_HIF1a,72.15
+5f,B45,45,,Integrated_Optical_Density_of_CRMP4,33.18
+5f,A46,46,,Integrated_Optical_Density_of_HIF1a,61.04
+5f,B46,46,,Integrated_Optical_Density_of_CRMP4,27.14
+5f,A47,47,,Integrated_Optical_Density_of_HIF1a,43.31
+5f,B47,47,,Integrated_Optical_Density_of_CRMP4,10.83
+5f,A48,48,,Integrated_Optical_Density_of_HIF1a,46.58
+5f,B48,48,,Integrated_Optical_Density_of_CRMP4,11.38
+5f,A49,49,,Integrated_Optical_Density_of_HIF1a,37.5
+5f,B49,49,,Integrated_Optical_Density_of_CRMP4,8.22
+5f,A50,50,,Integrated_Optical_Density_of_HIF1a,55.76
+5f,B50,50,,Integrated_Optical_Density_of_CRMP4,29.29
+5f,A51,51,,Integrated_Optical_Density_of_HIF1a,32.87
+5f,B51,51,,Integrated_Optical_Density_of_CRMP4,1.63
+5f,A52,52,,Integrated_Optical_Density_of_HIF1a,46.0
+5f,B52,52,,Integrated_Optical_Density_of_CRMP4,32.49
+5f,A53,53,,Integrated_Optical_Density_of_HIF1a,58.97
+5f,B53,53,,Integrated_Optical_Density_of_CRMP4,17.19
+5f,A54,54,,Integrated_Optical_Density_of_HIF1a,56.72
+5f,B54,54,,Integrated_Optical_Density_of_CRMP4,43.85
+5f,A55,55,,Integrated_Optical_Density_of_HIF1a,56.88
+5f,B55,55,,Integrated_Optical_Density_of_CRMP4,22.61
+5f,A56,56,,Integrated_Optical_Density_of_HIF1a,35.83
+5f,B56,56,,Integrated_Optical_Density_of_CRMP4,8.86
+5f,A57,57,,Integrated_Optical_Density_of_HIF1a,59.18
+5f,B57,57,,Integrated_Optical_Density_of_CRMP4,20.95
+5f,A58,58,,Integrated_Optical_Density_of_HIF1a,48.39
+5f,B58,58,,Integrated_Optical_Density_of_CRMP4,25.14
+5f,A59,59,,Integrated_Optical_Density_of_HIF1a,65.9
+5f,B59,59,,Integrated_Optical_Density_of_CRMP4,31.78
+5f,A60,60,,Integrated_Optical_Density_of_HIF1a,46.68
+5f,B60,60,,Integrated_Optical_Density_of_CRMP4,10.45
+5f,A61,61,,Integrated_Optical_Density_of_HIF1a,70.15
+5f,B61,61,,Integrated_Optical_Density_of_CRMP4,34.31
+5f,A62,62,,Integrated_Optical_Density_of_HIF1a,54.98
+5f,B62,62,,Integrated_Optical_Density_of_CRMP4,29.04
+5f,A63,63,,Integrated_Optical_Density_of_HIF1a,58.97
+5f,B63,63,,Integrated_Optical_Density_of_CRMP4,28.48
+5f,A64,64,,Integrated_Optical_Density_of_HIF1a,45.29
+5f,B64,64,,Integrated_Optical_Density_of_CRMP4,32.05
+5f,A65,65,,Integrated_Optical_Density_of_HIF1a,45.12
+5f,B65,65,,Integrated_Optical_Density_of_CRMP4,-5.92
+5f,A66,66,,Integrated_Optical_Density_of_HIF1a,45.37
+5f,B66,66,,Integrated_Optical_Density_of_CRMP4,16.93
+5f,A67,67,,Integrated_Optical_Density_of_HIF1a,62.01
+5f,B67,67,,Integrated_Optical_Density_of_CRMP4,22.02
+5f,A68,68,,Integrated_Optical_Density_of_HIF1a,44.63
+5f,B68,68,,Integrated_Optical_Density_of_CRMP4,23.46
+5f,A69,69,,Integrated_Optical_Density_of_HIF1a,48.61
+5f,B69,69,,Integrated_Optical_Density_of_CRMP4,40.4
+5f,A70,70,,Integrated_Optical_Density_of_HIF1a,64.03
+5f,B70,70,,Integrated_Optical_Density_of_CRMP4,15.78
+5f,A71,71,,Integrated_Optical_Density_of_HIF1a,56.19
+5f,B71,71,,Integrated_Optical_Density_of_CRMP4,16.96
+5f,A72,72,,Integrated_Optical_Density_of_HIF1a,46.91
+5f,B72,72,,Integrated_Optical_Density_of_CRMP4,17.94
+5f,A73,73,,Integrated_Optical_Density_of_HIF1a,53.42
+5f,B73,73,,Integrated_Optical_Density_of_CRMP4,33.42
+5f,A74,74,,Integrated_Optical_Density_of_HIF1a,33.14
+5f,B74,74,,Integrated_Optical_Density_of_CRMP4,23.34
+5f,A75,75,,Integrated_Optical_Density_of_HIF1a,31.89
+5f,B75,75,,Integrated_Optical_Density_of_CRMP4,5.05
+5f,A76,76,,Integrated_Optical_Density_of_HIF1a,55.21
+5f,B76,76,,Integrated_Optical_Density_of_CRMP4,33.69
+5f,A77,77,,Integrated_Optical_Density_of_HIF1a,80.0
+5f,B77,77,,Integrated_Optical_Density_of_CRMP4,38.24
+5f,A78,78,,Integrated_Optical_Density_of_HIF1a,74.13
+5f,B78,78,,Integrated_Optical_Density_of_CRMP4,45.9
+5f,A79,79,,Integrated_Optical_Density_of_HIF1a,80.0
+5f,B79,79,,Integrated_Optical_Density_of_CRMP4,39.75
+5f,A80,80,,Integrated_Optical_Density_of_HIF1a,56.85
+5f,B80,80,,Integrated_Optical_Density_of_CRMP4,31.76
+5f,A81,81,,Integrated_Optical_Density_of_HIF1a,43.68
+5f,B81,81,,Integrated_Optical_Density_of_CRMP4,19.23
+5f,A82,82,,Integrated_Optical_Density_of_HIF1a,62.82
+5f,B82,82,,Integrated_Optical_Density_of_CRMP4,20.81
+5f,A83,83,,Integrated_Optical_Density_of_HIF1a,35.67
+5f,B83,83,,Integrated_Optical_Density_of_CRMP4,5.31
+5f,A84,84,,Integrated_Optical_Density_of_HIF1a,20.0
+5f,B84,84,,Integrated_Optical_Density_of_CRMP4,10.93
+5f,A85,85,,Integrated_Optical_Density_of_HIF1a,55.09
+5f,B85,85,,Integrated_Optical_Density_of_CRMP4,18.22
+5f,A86,86,,Integrated_Optical_Density_of_HIF1a,62.4
+5f,B86,86,,Integrated_Optical_Density_of_CRMP4,19.44
+5f,A87,87,,Integrated_Optical_Density_of_HIF1a,58.46
+5f,B87,87,,Integrated_Optical_Density_of_CRMP4,25.02
+5f,A88,88,,Integrated_Optical_Density_of_HIF1a,68.6
+5f,B88,88,,Integrated_Optical_Density_of_CRMP4,37.45
+5f,A89,89,,Integrated_Optical_Density_of_HIF1a,59.19
+5f,B89,89,,Integrated_Optical_Density_of_CRMP4,34.06
+5f,A90,90,,Integrated_Optical_Density_of_HIF1a,54.16
+5f,B90,90,,Integrated_Optical_Density_of_CRMP4,17.85
+5f,A91,91,,Integrated_Optical_Density_of_HIF1a,37.35
+5f,B91,91,,Integrated_Optical_Density_of_CRMP4,14.04
+5f,A92,92,,Integrated_Optical_Density_of_HIF1a,48.45
+5f,B92,92,,Integrated_Optical_Density_of_CRMP4,27.3
+5f,A93,93,,Integrated_Optical_Density_of_HIF1a,35.82
+5f,B93,93,,Integrated_Optical_Density_of_CRMP4,8.29
+5f,A94,94,,Integrated_Optical_Density_of_HIF1a,45.57
+5f,B94,94,,Integrated_Optical_Density_of_CRMP4,29.77
+5f,A95,95,,Integrated_Optical_Density_of_HIF1a,72.83
+5f,B95,95,,Integrated_Optical_Density_of_CRMP4,36.69
+5f,A96,96,,Integrated_Optical_Density_of_HIF1a,52.52
+5f,B96,96,,Integrated_Optical_Density_of_CRMP4,13.94
+5f,A97,97,,Integrated_Optical_Density_of_HIF1a,54.52
+5f,B97,97,,Integrated_Optical_Density_of_CRMP4,31.36
+5f,A98,98,,Integrated_Optical_Density_of_HIF1a,41.67
+5f,B98,98,,Integrated_Optical_Density_of_CRMP4,15.08
+5f,A99,99,,Integrated_Optical_Density_of_HIF1a,80.0
+5f,B99,99,,Integrated_Optical_Density_of_CRMP4,54.82
+5f,A100,100,,Integrated_Optical_Density_of_HIF1a,26.2
+5f,B100,100,,Integrated_Optical_Density_of_CRMP4,7.91
+5f,A101,101,,Integrated_Optical_Density_of_HIF1a,38.88
+5f,B101,101,,Integrated_Optical_Density_of_CRMP4,31.71
+5f,A102,102,,Integrated_Optical_Density_of_HIF1a,61.35
+5f,B102,102,,Integrated_Optical_Density_of_CRMP4,51.7
+5f,A103,103,,Integrated_Optical_Density_of_HIF1a,40.99
+5f,B103,103,,Integrated_Optical_Density_of_CRMP4,23.61
+5f,A104,104,,Integrated_Optical_Density_of_HIF1a,40.47
+5f,B104,104,,Integrated_Optical_Density_of_CRMP4,22.71
+5f,A105,105,,Integrated_Optical_Density_of_HIF1a,56.1
+5f,B105,105,,Integrated_Optical_Density_of_CRMP4,22.51
+5f,A106,106,,Integrated_Optical_Density_of_HIF1a,58.98
+5f,B106,106,,Integrated_Optical_Density_of_CRMP4,28.96
+5f,A107,107,,Integrated_Optical_Density_of_HIF1a,58.19
+5f,B107,107,,Integrated_Optical_Density_of_CRMP4,35.44
+5f,A108,108,,Integrated_Optical_Density_of_HIF1a,39.73
+5f,B108,108,,Integrated_Optical_Density_of_CRMP4,37.29
+5f,A109,109,,Integrated_Optical_Density_of_HIF1a,59.04
+5f,B109,109,,Integrated_Optical_Density_of_CRMP4,40.21
+5f,A110,110,,Integrated_Optical_Density_of_HIF1a,35.48
+5f,B110,110,,Integrated_Optical_Density_of_CRMP4,6.83
+5f,A111,111,,Integrated_Optical_Density_of_HIF1a,38.99
+5f,B111,111,,Integrated_Optical_Density_of_CRMP4,29.67
+5f,A112,112,,Integrated_Optical_Density_of_HIF1a,38.04
+5f,B112,112,,Integrated_Optical_Density_of_CRMP4,9.31
+5f,A113,113,,Integrated_Optical_Density_of_HIF1a,53.93
+5f,B113,113,,Integrated_Optical_Density_of_CRMP4,43.29
+5f,A114,114,,Integrated_Optical_Density_of_HIF1a,45.77
+5f,B114,114,,Integrated_Optical_Density_of_CRMP4,32.67
+5f,A115,115,,Integrated_Optical_Density_of_HIF1a,38.58
+5f,B115,115,,Integrated_Optical_Density_of_CRMP4,21.67
+5f,A116,116,,Integrated_Optical_Density_of_HIF1a,50.38
+5f,B116,116,,Integrated_Optical_Density_of_CRMP4,10.89
+5f,A117,117,,Integrated_Optical_Density_of_HIF1a,37.72
+5f,B117,117,,Integrated_Optical_Density_of_CRMP4,22.42
+5f,A118,118,,Integrated_Optical_Density_of_HIF1a,43.94
+5f,B118,118,,Integrated_Optical_Density_of_CRMP4,12.79
+5f,A119,119,,Integrated_Optical_Density_of_HIF1a,46.26
+5f,B119,119,,Integrated_Optical_Density_of_CRMP4,13.28
+5f,A120,120,,Integrated_Optical_Density_of_HIF1a,43.19
+5f,B120,120,,Integrated_Optical_Density_of_CRMP4,17.81
+5f,A121,121,,Integrated_Optical_Density_of_HIF1a,37.93
+5f,B121,121,,Integrated_Optical_Density_of_CRMP4,-0.14
+5f,A122,122,,Integrated_Optical_Density_of_HIF1a,35.02
+5f,B122,122,,Integrated_Optical_Density_of_CRMP4,15.16
+5f,A123,123,,Integrated_Optical_Density_of_HIF1a,63.18
+5f,B123,123,,Integrated_Optical_Density_of_CRMP4,33.56
+5f,A124,124,,Integrated_Optical_Density_of_HIF1a,25.19
+5f,B124,124,,Integrated_Optical_Density_of_CRMP4,17.74
+5f,A125,125,,Integrated_Optical_Density_of_HIF1a,53.57
+5f,B125,125,,Integrated_Optical_Density_of_CRMP4,18.5
+5f,A126,126,,Integrated_Optical_Density_of_HIF1a,40.34
+5f,B126,126,,Integrated_Optical_Density_of_CRMP4,12.35
+5f,A127,127,,Integrated_Optical_Density_of_HIF1a,41.51
+5f,B127,127,,Integrated_Optical_Density_of_CRMP4,31.33
+5f,A128,128,,Integrated_Optical_Density_of_HIF1a,28.6
+5f,B128,128,,Integrated_Optical_Density_of_CRMP4,23.21
+5f,A129,129,,Integrated_Optical_Density_of_HIF1a,49.63
+5f,B129,129,,Integrated_Optical_Density_of_CRMP4,5.53
+5f,A130,130,,Integrated_Optical_Density_of_HIF1a,43.34
+5f,B130,130,,Integrated_Optical_Density_of_CRMP4,24.44
+5f,A131,131,,Integrated_Optical_Density_of_HIF1a,62.71
+5f,B131,131,,Integrated_Optical_Density_of_CRMP4,39.54
+5f,A132,132,,Integrated_Optical_Density_of_HIF1a,43.21
+5f,B132,132,,Integrated_Optical_Density_of_CRMP4,11.81
+5f,A133,133,,Integrated_Optical_Density_of_HIF1a,36.92
+5f,B133,133,,Integrated_Optical_Density_of_CRMP4,25.2
+5f,A134,134,,Integrated_Optical_Density_of_HIF1a,35.59
+5f,B134,134,,Integrated_Optical_Density_of_CRMP4,12.08
+5f,A135,135,,Integrated_Optical_Density_of_HIF1a,61.48
+5f,B135,135,,Integrated_Optical_Density_of_CRMP4,25.0
+5f,A136,136,,Integrated_Optical_Density_of_HIF1a,56.81
+5f,B136,136,,Integrated_Optical_Density_of_CRMP4,14.01
+5f,A137,137,,Integrated_Optical_Density_of_HIF1a,45.81
+5f,B137,137,,Integrated_Optical_Density_of_CRMP4,33.66
+5f,A138,138,,Integrated_Optical_Density_of_HIF1a,69.91
+5f,B138,138,,Integrated_Optical_Density_of_CRMP4,23.41
+5f,A139,139,,Integrated_Optical_Density_of_HIF1a,53.2
+5f,B139,139,,Integrated_Optical_Density_of_CRMP4,-8.7
+5f,A140,140,,Integrated_Optical_Density_of_HIF1a,46.47
+5f,B140,140,,Integrated_Optical_Density_of_CRMP4,5.67
+5f,A141,141,,Integrated_Optical_Density_of_HIF1a,56.22
+5f,B141,141,,Integrated_Optical_Density_of_CRMP4,17.76
+5f,A142,142,,Integrated_Optical_Density_of_HIF1a,36.79
+5f,B142,142,,Integrated_Optical_Density_of_CRMP4,1.04
+5f,A143,143,,Integrated_Optical_Density_of_HIF1a,51.2
+5f,B143,143,,Integrated_Optical_Density_of_CRMP4,36.79
+5f,A144,144,,Integrated_Optical_Density_of_HIF1a,36.41
+5f,B144,144,,Integrated_Optical_Density_of_CRMP4,4.18
+5f,A145,145,,Integrated_Optical_Density_of_HIF1a,56.91
+5f,B145,145,,Integrated_Optical_Density_of_CRMP4,20.23
+5f,A146,146,,Integrated_Optical_Density_of_HIF1a,57.6
+5f,B146,146,,Integrated_Optical_Density_of_CRMP4,25.91
+5f,A147,147,,Integrated_Optical_Density_of_HIF1a,48.69
+5f,B147,147,,Integrated_Optical_Density_of_CRMP4,26.86
+5f,A148,148,,Integrated_Optical_Density_of_HIF1a,62.92
+5f,B148,148,,Integrated_Optical_Density_of_CRMP4,14.14
+5f,A149,149,,Integrated_Optical_Density_of_HIF1a,41.56
+5f,B149,149,,Integrated_Optical_Density_of_CRMP4,-1.59
+5f,A150,150,,Integrated_Optical_Density_of_HIF1a,56.47
+5f,B150,150,,Integrated_Optical_Density_of_CRMP4,14.82
+5f,A151,151,,Integrated_Optical_Density_of_HIF1a,48.51
+5f,B151,151,,Integrated_Optical_Density_of_CRMP4,25.81
+5f,A152,152,,Integrated_Optical_Density_of_HIF1a,36.14
+5f,B152,152,,Integrated_Optical_Density_of_CRMP4,10.47
+5f,A153,153,,Integrated_Optical_Density_of_HIF1a,58.25
+5f,B153,153,,Integrated_Optical_Density_of_CRMP4,31.64
+5f,A154,154,,Integrated_Optical_Density_of_HIF1a,70.38
+5f,B154,154,,Integrated_Optical_Density_of_CRMP4,24.66
+5f,A155,155,,Integrated_Optical_Density_of_HIF1a,80.0
+5f,B155,155,,Integrated_Optical_Density_of_CRMP4,47.52
+5f,A156,156,,Integrated_Optical_Density_of_HIF1a,51.11
+5f,B156,156,,Integrated_Optical_Density_of_CRMP4,24.78
+5f,A157,157,,Integrated_Optical_Density_of_HIF1a,55.77
+5f,B157,157,,Integrated_Optical_Density_of_CRMP4,25.15
+5f,A158,158,,Integrated_Optical_Density_of_HIF1a,70.51
+5f,B158,158,,Integrated_Optical_Density_of_CRMP4,37.97
+5f,A159,159,,Integrated_Optical_Density_of_HIF1a,37.4
+5f,B159,159,,Integrated_Optical_Density_of_CRMP4,18.04
+5f,A160,160,,Integrated_Optical_Density_of_HIF1a,68.2
+5f,B160,160,,Integrated_Optical_Density_of_CRMP4,34.11
+5f,A161,161,,Integrated_Optical_Density_of_HIF1a,30.07
+5f,B161,161,,Integrated_Optical_Density_of_CRMP4,-4.19
+5f,A162,162,,Integrated_Optical_Density_of_HIF1a,36.13
+5f,B162,162,,Integrated_Optical_Density_of_CRMP4,17.24
+5f,A163,163,,Integrated_Optical_Density_of_HIF1a,47.31
+5f,B163,163,,Integrated_Optical_Density_of_CRMP4,19.1
+5f,A164,164,,Integrated_Optical_Density_of_HIF1a,45.39
+5f,B164,164,,Integrated_Optical_Density_of_CRMP4,23.99
+5f,A165,165,,Integrated_Optical_Density_of_HIF1a,61.61
+5f,B165,165,,Integrated_Optical_Density_of_CRMP4,30.96
+5f,A166,166,,Integrated_Optical_Density_of_HIF1a,37.18
+5f,B166,166,,Integrated_Optical_Density_of_CRMP4,11.07
+5f,A167,167,,Integrated_Optical_Density_of_HIF1a,48.48
+5f,B167,167,,Integrated_Optical_Density_of_CRMP4,25.99
+5f,A168,168,,Integrated_Optical_Density_of_HIF1a,45.81
+5f,B168,168,,Integrated_Optical_Density_of_CRMP4,35.39
+5f,A169,169,,Integrated_Optical_Density_of_HIF1a,51.95
+5f,B169,169,,Integrated_Optical_Density_of_CRMP4,29.01
+5f,A170,170,,Integrated_Optical_Density_of_HIF1a,57.36
+5f,B170,170,,Integrated_Optical_Density_of_CRMP4,27.0
+5f,A171,171,,Integrated_Optical_Density_of_HIF1a,61.19
+5f,B171,171,,Integrated_Optical_Density_of_CRMP4,30.15
+5f,A172,172,,Integrated_Optical_Density_of_HIF1a,53.85
+5f,B172,172,,Integrated_Optical_Density_of_CRMP4,35.11
+5f,A173,173,,Integrated_Optical_Density_of_HIF1a,54.6
+5f,B173,173,,Integrated_Optical_Density_of_CRMP4,18.52
+5f,A174,174,,Integrated_Optical_Density_of_HIF1a,50.6
+5f,B174,174,,Integrated_Optical_Density_of_CRMP4,23.2
+5f,A175,175,,Integrated_Optical_Density_of_HIF1a,31.26
+5f,B175,175,,Integrated_Optical_Density_of_CRMP4,8.74
+5f,A176,176,,Integrated_Optical_Density_of_HIF1a,28.08
+5f,B176,176,,Integrated_Optical_Density_of_CRMP4,-3.97
+5f,A177,177,,Integrated_Optical_Density_of_HIF1a,54.31
+5f,B177,177,,Integrated_Optical_Density_of_CRMP4,32.65
+5f,A178,178,,Integrated_Optical_Density_of_HIF1a,33.35
+5f,B178,178,,Integrated_Optical_Density_of_CRMP4,22.74
+5f,A179,179,,Integrated_Optical_Density_of_HIF1a,40.52
+5f,B179,179,,Integrated_Optical_Density_of_CRMP4,14.49
+5f,A180,180,,Integrated_Optical_Density_of_HIF1a,52.63
+5f,B180,180,,Integrated_Optical_Density_of_CRMP4,22.71
+5f,A181,181,,Integrated_Optical_Density_of_HIF1a,45.78
+5f,B181,181,,Integrated_Optical_Density_of_CRMP4,26.61
+5f,A182,182,,Integrated_Optical_Density_of_HIF1a,40.41
+5f,B182,182,,Integrated_Optical_Density_of_CRMP4,35.24
+5f,A183,183,,Integrated_Optical_Density_of_HIF1a,39.16
+5f,B183,183,,Integrated_Optical_Density_of_CRMP4,16.18
+5f,A184,184,,Integrated_Optical_Density_of_HIF1a,50.45
+5f,B184,184,,Integrated_Optical_Density_of_CRMP4,42.59
+5f,A185,185,,Integrated_Optical_Density_of_HIF1a,67.61
+5f,B185,185,,Integrated_Optical_Density_of_CRMP4,46.41
+5f,A186,186,,Integrated_Optical_Density_of_HIF1a,29.63
+5f,B186,186,,Integrated_Optical_Density_of_CRMP4,-6.71
+5f,A187,187,,Integrated_Optical_Density_of_HIF1a,47.05
+5f,B187,187,,Integrated_Optical_Density_of_CRMP4,20.26
+5f,A188,188,,Integrated_Optical_Density_of_HIF1a,61.54
+5f,B188,188,,Integrated_Optical_Density_of_CRMP4,34.34
+5f,A189,189,,Integrated_Optical_Density_of_HIF1a,53.16
+5f,B189,189,,Integrated_Optical_Density_of_CRMP4,22.25
+5f,A190,190,,Integrated_Optical_Density_of_HIF1a,42.82
+5f,B190,190,,Integrated_Optical_Density_of_CRMP4,29.54
+5f,A191,191,,Integrated_Optical_Density_of_HIF1a,50.39
+5f,B191,191,,Integrated_Optical_Density_of_CRMP4,26.81
+5f,A192,192,,Integrated_Optical_Density_of_HIF1a,54.91
+5f,B192,192,,Integrated_Optical_Density_of_CRMP4,31.0
+5f,A193,193,,Integrated_Optical_Density_of_HIF1a,62.19
+5f,B193,193,,Integrated_Optical_Density_of_CRMP4,27.44
+5f,A194,194,,Integrated_Optical_Density_of_HIF1a,30.82
+5f,B194,194,,Integrated_Optical_Density_of_CRMP4,-5.17
+5f,A195,195,,Integrated_Optical_Density_of_HIF1a,39.66
+5f,B195,195,,Integrated_Optical_Density_of_CRMP4,20.8
+5f,A196,196,,Integrated_Optical_Density_of_HIF1a,53.32
+5f,B196,196,,Integrated_Optical_Density_of_CRMP4,14.05
+5f,A197,197,,Integrated_Optical_Density_of_HIF1a,55.2
+5f,B197,197,,Integrated_Optical_Density_of_CRMP4,33.79
+5f,A198,198,,Integrated_Optical_Density_of_HIF1a,52.93
+5f,B198,198,,Integrated_Optical_Density_of_CRMP4,26.71
+5f,A199,199,,Integrated_Optical_Density_of_HIF1a,54.94
+5f,B199,199,,Integrated_Optical_Density_of_CRMP4,54.25
+5f,A200,200,,Integrated_Optical_Density_of_HIF1a,60.59
+5f,B200,200,,Integrated_Optical_Density_of_CRMP4,32.4
+5f,A201,201,,Integrated_Optical_Density_of_HIF1a,55.51
+5f,B201,201,,Integrated_Optical_Density_of_CRMP4,7.98
+5f,A202,202,,Integrated_Optical_Density_of_HIF1a,80.0
+5f,B202,202,,Integrated_Optical_Density_of_CRMP4,60.0
+5f,A203,203,,Integrated_Optical_Density_of_HIF1a,41.91
+5f,B203,203,,Integrated_Optical_Density_of_CRMP4,23.55
+5f,A204,204,,Integrated_Optical_Density_of_HIF1a,45.71
+5f,B204,204,,Integrated_Optical_Density_of_CRMP4,32.36
+5f,A205,205,,Integrated_Optical_Density_of_HIF1a,32.58
+5f,B205,205,,Integrated_Optical_Density_of_CRMP4,27.52
+5f,A206,206,,Integrated_Optical_Density_of_HIF1a,57.15
+5f,B206,206,,Integrated_Optical_Density_of_CRMP4,17.69
+5f,A207,207,,Integrated_Optical_Density_of_HIF1a,52.89
+5f,B207,207,,Integrated_Optical_Density_of_CRMP4,14.58
+5f,A208,208,,Integrated_Optical_Density_of_HIF1a,48.11
+5f,B208,208,,Integrated_Optical_Density_of_CRMP4,30.03
+5f,A209,209,,Integrated_Optical_Density_of_HIF1a,36.24
+5f,B209,209,,Integrated_Optical_Density_of_CRMP4,4.81
+5f,A210,210,,Integrated_Optical_Density_of_HIF1a,73.57
+5f,B210,210,,Integrated_Optical_Density_of_CRMP4,17.69
+5f,A211,211,,Integrated_Optical_Density_of_HIF1a,55.02
+5f,B211,211,,Integrated_Optical_Density_of_CRMP4,18.84
+5f,A212,212,,Integrated_Optical_Density_of_HIF1a,59.91
+5f,B212,212,,Integrated_Optical_Density_of_CRMP4,26.21
+5f,A213,213,,Integrated_Optical_Density_of_HIF1a,33.86
+5f,B213,213,,Integrated_Optical_Density_of_CRMP4,20.4
+5f,A214,214,,Integrated_Optical_Density_of_HIF1a,54.01
+5f,B214,214,,Integrated_Optical_Density_of_CRMP4,20.21
+5f,A215,215,,Integrated_Optical_Density_of_HIF1a,56.01
+5f,B215,215,,Integrated_Optical_Density_of_CRMP4,19.11
+5f,A216,216,,Integrated_Optical_Density_of_HIF1a,70.7
+5f,B216,216,,Integrated_Optical_Density_of_CRMP4,38.17
+5f,A217,217,,Integrated_Optical_Density_of_HIF1a,57.06
+5f,B217,217,,Integrated_Optical_Density_of_CRMP4,27.82
+5f,A218,218,,Integrated_Optical_Density_of_HIF1a,62.84
+5f,B218,218,,Integrated_Optical_Density_of_CRMP4,37.45
+5f,A219,219,,Integrated_Optical_Density_of_HIF1a,31.34
+5f,B219,219,,Integrated_Optical_Density_of_CRMP4,-0.04
+5f,A220,220,,Integrated_Optical_Density_of_HIF1a,47.51
+5f,B220,220,,Integrated_Optical_Density_of_CRMP4,41.75
+5f,A221,221,,Integrated_Optical_Density_of_HIF1a,51.05
+5f,B221,221,,Integrated_Optical_Density_of_CRMP4,11.83
+s7d,A2,2,,Integrated_Optical_Density_of_HIF1a,55.9605698361347
+s7d,B2,2,,Integrated_Optical_Density_of_CRMP4,73.146585666735
+s7d,A3,3,,Integrated_Optical_Density_of_HIF1a,48.3408283859457
+s7d,B3,3,,Integrated_Optical_Density_of_CRMP4,31.3273480740825
+s7d,A4,4,,Integrated_Optical_Density_of_HIF1a,57.7722624572083
+s7d,B4,4,,Integrated_Optical_Density_of_CRMP4,56.8626019037451
+s7d,A5,5,,Integrated_Optical_Density_of_HIF1a,68.2763582768963
+s7d,B5,5,,Integrated_Optical_Density_of_CRMP4,33.8728412881034
+s7d,A6,6,,Integrated_Optical_Density_of_HIF1a,47.1901595033199
+s7d,B6,6,,Integrated_Optical_Density_of_CRMP4,45.2806813421056
+s7d,A7,7,,Integrated_Optical_Density_of_HIF1a,47.1903565166098
+s7d,B7,7,,Integrated_Optical_Density_of_CRMP4,60.8895059696736
+s7d,A8,8,,Integrated_Optical_Density_of_HIF1a,68.9505537860887
+s7d,B8,8,,Integrated_Optical_Density_of_CRMP4,50.6428001909546
+s7d,A9,9,,Integrated_Optical_Density_of_HIF1a,59.2092167498349
+s7d,B9,9,,Integrated_Optical_Density_of_CRMP4,39.2225522207069
+s7d,A10,10,,Integrated_Optical_Density_of_HIF1a,44.3663073687805
+s7d,B10,10,,Integrated_Optical_Density_of_CRMP4,42.8469629074003
+s7d,A11,11,,Integrated_Optical_Density_of_HIF1a,56.5107205230315
+s7d,B11,11,,Integrated_Optical_Density_of_CRMP4,56.7959774893467
+s7d,A12,12,,Integrated_Optical_Density_of_HIF1a,44.4389876862504
+s7d,B12,12,,Integrated_Optical_Density_of_CRMP4,42.6963336828286
+s7d,A13,13,,Integrated_Optical_Density_of_HIF1a,44.4112429571569
+s7d,B13,13,,Integrated_Optical_Density_of_CRMP4,52.1645858958197
+s7d,A14,14,,Integrated_Optical_Density_of_HIF1a,52.9035472587924
+s7d,B14,14,,Integrated_Optical_Density_of_CRMP4,50.4557183990381
+s7d,A15,15,,Integrated_Optical_Density_of_HIF1a,27.0406370641064
+s7d,B15,15,,Integrated_Optical_Density_of_CRMP4,43.4839965239418
+s7d,A16,16,,Integrated_Optical_Density_of_HIF1a,29.3009860098436
+s7d,B16,16,,Integrated_Optical_Density_of_CRMP4,71.4394408932532
+s7d,A17,17,,Integrated_Optical_Density_of_HIF1a,43.2525496491083
+s7d,B17,17,,Integrated_Optical_Density_of_CRMP4,56.3391902231801
+s7d,A18,18,,Integrated_Optical_Density_of_HIF1a,37.8460265559869
+s7d,B18,18,,Integrated_Optical_Density_of_CRMP4,29.7485741334239
+s7d,A19,19,,Integrated_Optical_Density_of_HIF1a,53.7709679911432
+s7d,B19,19,,Integrated_Optical_Density_of_CRMP4,51.8645431476942
+s7d,A20,20,,Integrated_Optical_Density_of_HIF1a,39.1037110937454
+s7d,B20,20,,Integrated_Optical_Density_of_CRMP4,43.3821353523161
+s7d,A21,21,,Integrated_Optical_Density_of_HIF1a,33.0523555839765
+s7d,B21,21,,Integrated_Optical_Density_of_CRMP4,58.5243333479622
+s7d,A22,22,,Integrated_Optical_Density_of_HIF1a,67.5877852270586
+s7d,B22,22,,Integrated_Optical_Density_of_CRMP4,42.0747926156729
+s7d,A23,23,,Integrated_Optical_Density_of_HIF1a,47.2906843941615
+s7d,B23,23,,Integrated_Optical_Density_of_CRMP4,48.852635585331
+s7d,A24,24,,Integrated_Optical_Density_of_HIF1a,50.810338456255
+s7d,B24,24,,Integrated_Optical_Density_of_CRMP4,55.0498727898045
+s7d,A25,25,,Integrated_Optical_Density_of_HIF1a,32.9030217654385
+s7d,B25,25,,Integrated_Optical_Density_of_CRMP4,58.6575519417012
+s7d,A26,26,,Integrated_Optical_Density_of_HIF1a,43.4674073056978
+s7d,B26,26,,Integrated_Optical_Density_of_CRMP4,37.9970359294422
+s7d,A27,27,,Integrated_Optical_Density_of_HIF1a,51.3310710765183
+s7d,B27,27,,Integrated_Optical_Density_of_CRMP4,46.6549876415905
+s7d,A28,28,,Integrated_Optical_Density_of_HIF1a,36.1880770709323
+s7d,B28,28,,Integrated_Optical_Density_of_CRMP4,45.2505468883904
+s7d,A29,29,,Integrated_Optical_Density_of_HIF1a,54.508376220148
+s7d,B29,29,,Integrated_Optical_Density_of_CRMP4,43.4667076742628
+s7d,A30,30,,Integrated_Optical_Density_of_HIF1a,42.7923357209743
+s7d,B30,30,,Integrated_Optical_Density_of_CRMP4,67.6545424028109
+s7d,A31,31,,Integrated_Optical_Density_of_HIF1a,46.4996750024806
+s7d,B31,31,,Integrated_Optical_Density_of_CRMP4,54.0498171096095
+s7d,A32,32,,Integrated_Optical_Density_of_HIF1a,42.7795206532472
+s7d,B32,32,,Integrated_Optical_Density_of_CRMP4,37.3911604566495
+s7d,A33,33,,Integrated_Optical_Density_of_HIF1a,72.2273382141072
+s7d,B33,33,,Integrated_Optical_Density_of_CRMP4,59.1786194705477
+s7d,A34,34,,Integrated_Optical_Density_of_HIF1a,49.8380333031447
+s7d,B34,34,,Integrated_Optical_Density_of_CRMP4,71.2215619701263
+s7d,A35,35,,Integrated_Optical_Density_of_HIF1a,37.3074688525292
+s7d,B35,35,,Integrated_Optical_Density_of_CRMP4,60.3246526055114
+s7d,A36,36,,Integrated_Optical_Density_of_HIF1a,59.8705389452382
+s7d,B36,36,,Integrated_Optical_Density_of_CRMP4,34.8063003404598
+s7d,A37,37,,Integrated_Optical_Density_of_HIF1a,35.3498762003477
+s7d,B37,37,,Integrated_Optical_Density_of_CRMP4,45.1576592713374
+s7d,A38,38,,Integrated_Optical_Density_of_HIF1a,52.506363140057
+s7d,B38,38,,Integrated_Optical_Density_of_CRMP4,62.6691114918662
+s7d,A39,39,,Integrated_Optical_Density_of_HIF1a,26.4839585134426
+s7d,B39,39,,Integrated_Optical_Density_of_CRMP4,42.9233053438121
+s7d,A40,40,,Integrated_Optical_Density_of_HIF1a,34.0617674132188
+s7d,B40,40,,Integrated_Optical_Density_of_CRMP4,54.4381942814622
+s7d,A41,41,,Integrated_Optical_Density_of_HIF1a,52.3623348304294
+s7d,B41,41,,Integrated_Optical_Density_of_CRMP4,57.7463405342933
+s7d,A42,42,,Integrated_Optical_Density_of_HIF1a,58.8615989599449
+s7d,B42,42,,Integrated_Optical_Density_of_CRMP4,40.7306952842191
+s7d,A43,43,,Integrated_Optical_Density_of_HIF1a,52.0564193742796
+s7d,B43,43,,Integrated_Optical_Density_of_CRMP4,49.404746439382
+s7d,A44,44,,Integrated_Optical_Density_of_HIF1a,48.6122206113411
+s7d,B44,44,,Integrated_Optical_Density_of_CRMP4,20.0
+s7d,A45,45,,Integrated_Optical_Density_of_HIF1a,46.3867556529285
+s7d,B45,45,,Integrated_Optical_Density_of_CRMP4,39.7561235866571
+s7d,A46,46,,Integrated_Optical_Density_of_HIF1a,32.2577361155908
+s7d,B46,46,,Integrated_Optical_Density_of_CRMP4,47.4743184860684
+s7d,A47,47,,Integrated_Optical_Density_of_HIF1a,41.3618694992635
+s7d,B47,47,,Integrated_Optical_Density_of_CRMP4,37.5221681803515
+s7d,A48,48,,Integrated_Optical_Density_of_HIF1a,44.4723347484825
+s7d,B48,48,,Integrated_Optical_Density_of_CRMP4,66.3241130393163
+s7d,A49,49,,Integrated_Optical_Density_of_HIF1a,62.6854667146269
+s7d,B49,49,,Integrated_Optical_Density_of_CRMP4,35.6985862203936
+s7d,A50,50,,Integrated_Optical_Density_of_HIF1a,54.1234194748215
+s7d,B50,50,,Integrated_Optical_Density_of_CRMP4,45.5995551330301
+s7d,A51,51,,Integrated_Optical_Density_of_HIF1a,28.8435181356471
+s7d,B51,51,,Integrated_Optical_Density_of_CRMP4,51.3074057728609
+s7d,A52,52,,Integrated_Optical_Density_of_HIF1a,53.8890076327375
+s7d,B52,52,,Integrated_Optical_Density_of_CRMP4,64.4127328906611
+s7d,A53,53,,Integrated_Optical_Density_of_HIF1a,45.3790126350042
+s7d,B53,53,,Integrated_Optical_Density_of_CRMP4,35.6413784882056
+s7d,A54,54,,Integrated_Optical_Density_of_HIF1a,41.8769359963285
+s7d,B54,54,,Integrated_Optical_Density_of_CRMP4,61.6316375215495
+s7d,A55,55,,Integrated_Optical_Density_of_HIF1a,57.3401154660904
+s7d,B55,55,,Integrated_Optical_Density_of_CRMP4,50.1023306101958
+s7d,A56,56,,Integrated_Optical_Density_of_HIF1a,62.3719942699514
+s7d,B56,56,,Integrated_Optical_Density_of_CRMP4,40.1849134895204
+s7d,A57,57,,Integrated_Optical_Density_of_HIF1a,61.1753614293943
+s7d,B57,57,,Integrated_Optical_Density_of_CRMP4,54.6210347426327
+s7d,A58,58,,Integrated_Optical_Density_of_HIF1a,39.9293897213283
+s7d,B58,58,,Integrated_Optical_Density_of_CRMP4,51.9905969557347
+s7d,A59,59,,Integrated_Optical_Density_of_HIF1a,46.2894514897854
+s7d,B59,59,,Integrated_Optical_Density_of_CRMP4,43.997831228412
+s7d,A60,60,,Integrated_Optical_Density_of_HIF1a,53.9751611768427
+s7d,B60,60,,Integrated_Optical_Density_of_CRMP4,50.6980208499001
+s7d,A61,61,,Integrated_Optical_Density_of_HIF1a,61.7065415254683
+s7d,B61,61,,Integrated_Optical_Density_of_CRMP4,46.1468640313824
+s7d,A62,62,,Integrated_Optical_Density_of_HIF1a,44.2499091458565
+s7d,B62,62,,Integrated_Optical_Density_of_CRMP4,51.1351734525124
+s7d,A63,63,,Integrated_Optical_Density_of_HIF1a,47.7720922800341
+s7d,B63,63,,Integrated_Optical_Density_of_CRMP4,56.6213067452104
+s7d,A64,64,,Integrated_Optical_Density_of_HIF1a,36.7239803119276
+s7d,B64,64,,Integrated_Optical_Density_of_CRMP4,65.8601681614535
+s7d,A65,65,,Integrated_Optical_Density_of_HIF1a,35.6455205110319
+s7d,B65,65,,Integrated_Optical_Density_of_CRMP4,37.6218450117315
+s7d,A66,66,,Integrated_Optical_Density_of_HIF1a,59.7503098687303
+s7d,B66,66,,Integrated_Optical_Density_of_CRMP4,71.3303337465626
+s7d,A67,67,,Integrated_Optical_Density_of_HIF1a,66.2748803428498
+s7d,B67,67,,Integrated_Optical_Density_of_CRMP4,30.4791220047749
+s7d,A68,68,,Integrated_Optical_Density_of_HIF1a,49.1358785410359
+s7d,B68,68,,Integrated_Optical_Density_of_CRMP4,48.4821490496441
+s7d,A69,69,,Integrated_Optical_Density_of_HIF1a,62.0423947747042
+s7d,B69,69,,Integrated_Optical_Density_of_CRMP4,55.8831720648457
+s7d,A70,70,,Integrated_Optical_Density_of_HIF1a,54.3396323005716
+s7d,B70,70,,Integrated_Optical_Density_of_CRMP4,52.8099186773503
+s7d,A71,71,,Integrated_Optical_Density_of_HIF1a,42.2585629447385
+s7d,B71,71,,Integrated_Optical_Density_of_CRMP4,43.773004801794
+s7d,A72,72,,Integrated_Optical_Density_of_HIF1a,54.3367472661009
+s7d,B72,72,,Integrated_Optical_Density_of_CRMP4,47.9187774964272
+s7d,A73,73,,Integrated_Optical_Density_of_HIF1a,68.4564387975916
+s7d,B73,73,,Integrated_Optical_Density_of_CRMP4,45.0699906534116
+s7d,A74,74,,Integrated_Optical_Density_of_HIF1a,49.5700875306805
+s7d,B74,74,,Integrated_Optical_Density_of_CRMP4,44.1063524305578
+s7d,A75,75,,Integrated_Optical_Density_of_HIF1a,68.775723869768
+s7d,B75,75,,Integrated_Optical_Density_of_CRMP4,58.4960209702102
+s7d,A76,76,,Integrated_Optical_Density_of_HIF1a,20.0
+s7d,B76,76,,Integrated_Optical_Density_of_CRMP4,53.5701548596504
+s7d,A77,77,,Integrated_Optical_Density_of_HIF1a,59.8628300525026
+s7d,B77,77,,Integrated_Optical_Density_of_CRMP4,43.0709040473934
+s7d,A78,78,,Integrated_Optical_Density_of_HIF1a,51.044564818858
+s7d,B78,78,,Integrated_Optical_Density_of_CRMP4,58.9959987543325
+s7d,A79,79,,Integrated_Optical_Density_of_HIF1a,46.4119117944095
+s7d,B79,79,,Integrated_Optical_Density_of_CRMP4,53.072995208766
+s7d,A80,80,,Integrated_Optical_Density_of_HIF1a,51.101129318426
+s7d,B80,80,,Integrated_Optical_Density_of_CRMP4,58.1286211883896
+s7d,A81,81,,Integrated_Optical_Density_of_HIF1a,26.1491730247892
+s7d,B81,81,,Integrated_Optical_Density_of_CRMP4,56.2962884192361
+s7d,A82,82,,Integrated_Optical_Density_of_HIF1a,47.3639373459498
+s7d,B82,82,,Integrated_Optical_Density_of_CRMP4,41.7100498907792
+s7d,A83,83,,Integrated_Optical_Density_of_HIF1a,54.2853508581409
+s7d,B83,83,,Integrated_Optical_Density_of_CRMP4,44.3981895980303
+s7d,A84,84,,Integrated_Optical_Density_of_HIF1a,67.7347285368981
+s7d,B84,84,,Integrated_Optical_Density_of_CRMP4,57.4729360512326
+s7d,A85,85,,Integrated_Optical_Density_of_HIF1a,43.7807573807162
+s7d,B85,85,,Integrated_Optical_Density_of_CRMP4,56.1037026543346
+s7d,A86,86,,Integrated_Optical_Density_of_HIF1a,40.2980767652817
+s7d,B86,86,,Integrated_Optical_Density_of_CRMP4,49.7909840603585
+s7d,A87,87,,Integrated_Optical_Density_of_HIF1a,43.9789154769855
+s7d,B87,87,,Integrated_Optical_Density_of_CRMP4,51.1732738330878
+s7d,A88,88,,Integrated_Optical_Density_of_HIF1a,60.9848254124248
+s7d,B88,88,,Integrated_Optical_Density_of_CRMP4,62.7766489578842
+s7d,A89,89,,Integrated_Optical_Density_of_HIF1a,53.9450133159162
+s7d,B89,89,,Integrated_Optical_Density_of_CRMP4,44.0842861116417
+s7d,A90,90,,Integrated_Optical_Density_of_HIF1a,43.6428775547955
+s7d,B90,90,,Integrated_Optical_Density_of_CRMP4,55.4709738117003
+s7d,A91,91,,Integrated_Optical_Density_of_HIF1a,56.1592091973602
+s7d,B91,91,,Integrated_Optical_Density_of_CRMP4,47.978073475661
+s7d,A92,92,,Integrated_Optical_Density_of_HIF1a,51.1649305921764
+s7d,B92,92,,Integrated_Optical_Density_of_CRMP4,47.8231879677278
+s7d,A93,93,,Integrated_Optical_Density_of_HIF1a,61.6237398863946
+s7d,B93,93,,Integrated_Optical_Density_of_CRMP4,60.9877685198719
+s7d,A94,94,,Integrated_Optical_Density_of_HIF1a,41.5753628734717
+s7d,B94,94,,Integrated_Optical_Density_of_CRMP4,58.2541634898803
+s7d,A95,95,,Integrated_Optical_Density_of_HIF1a,46.0680542408267
+s7d,B95,95,,Integrated_Optical_Density_of_CRMP4,58.1350963600063
+s7d,A96,96,,Integrated_Optical_Density_of_HIF1a,45.2947021624141
+s7d,B96,96,,Integrated_Optical_Density_of_CRMP4,63.0547880715432
+s7d,A97,97,,Integrated_Optical_Density_of_HIF1a,32.4378206224145
+s7d,B97,97,,Integrated_Optical_Density_of_CRMP4,50.2100384163275
+s7d,A98,98,,Integrated_Optical_Density_of_HIF1a,53.5534433247749
+s7d,B98,98,,Integrated_Optical_Density_of_CRMP4,56.8195297129496
+s7d,A99,99,,Integrated_Optical_Density_of_HIF1a,53.1326632661586
+s7d,B99,99,,Integrated_Optical_Density_of_CRMP4,46.8973324340654
+s7d,A100,100,,Integrated_Optical_Density_of_HIF1a,50.0613614797095
+s7d,B100,100,,Integrated_Optical_Density_of_CRMP4,53.2416635248844
+s7d,A101,101,,Integrated_Optical_Density_of_HIF1a,47.1849543994982
+s7d,B101,101,,Integrated_Optical_Density_of_CRMP4,48.6985694563231
+s7d,A102,102,,Integrated_Optical_Density_of_HIF1a,33.015551095395
+s7d,B102,102,,Integrated_Optical_Density_of_CRMP4,50.9699596499271
+s7d,A103,103,,Integrated_Optical_Density_of_HIF1a,44.9522561268156
+s7d,B103,103,,Integrated_Optical_Density_of_CRMP4,55.9515702543691
+s7d,A104,104,,Integrated_Optical_Density_of_HIF1a,45.8874258016787
+s7d,B104,104,,Integrated_Optical_Density_of_CRMP4,41.8177931676652
+s7d,A105,105,,Integrated_Optical_Density_of_HIF1a,40.3726727693405
+s7d,B105,105,,Integrated_Optical_Density_of_CRMP4,70.9238727568546
+s7d,A106,106,,Integrated_Optical_Density_of_HIF1a,48.0645714600078
+s7d,B106,106,,Integrated_Optical_Density_of_CRMP4,39.9398261850029
+s7d,A107,107,,Integrated_Optical_Density_of_HIF1a,54.8486102817744
+s7d,B107,107,,Integrated_Optical_Density_of_CRMP4,37.8581138721226
+s7d,A108,108,,Integrated_Optical_Density_of_HIF1a,72.6342308145263
+s7d,B108,108,,Integrated_Optical_Density_of_CRMP4,61.5811087350006
+s7d,A109,109,,Integrated_Optical_Density_of_HIF1a,52.094933753982
+s7d,B109,109,,Integrated_Optical_Density_of_CRMP4,57.9166269396293
+s7d,A110,110,,Integrated_Optical_Density_of_HIF1a,53.0906046886731
+s7d,B110,110,,Integrated_Optical_Density_of_CRMP4,56.2411981705215
+s7d,A111,111,,Integrated_Optical_Density_of_HIF1a,49.1066490108059
+s7d,B111,111,,Integrated_Optical_Density_of_CRMP4,56.2834550926428
+s7d,A112,112,,Integrated_Optical_Density_of_HIF1a,26.9747454164115
+s7d,B112,112,,Integrated_Optical_Density_of_CRMP4,49.8775322715308
+s7d,A113,113,,Integrated_Optical_Density_of_HIF1a,49.6818334946094
+s7d,B113,113,,Integrated_Optical_Density_of_CRMP4,41.0274562851416
+s7d,A114,114,,Integrated_Optical_Density_of_HIF1a,50.7227625192923
+s7d,B114,114,,Integrated_Optical_Density_of_CRMP4,50.7580455819372
+s7d,A115,115,,Integrated_Optical_Density_of_HIF1a,79.5589053498234
+s7d,B115,115,,Integrated_Optical_Density_of_CRMP4,43.2283828848788
+s7d,A116,116,,Integrated_Optical_Density_of_HIF1a,47.6916684226265
+s7d,B116,116,,Integrated_Optical_Density_of_CRMP4,59.7511973341775
+s7d,A117,117,,Integrated_Optical_Density_of_HIF1a,53.6185681080033
+s7d,B117,117,,Integrated_Optical_Density_of_CRMP4,48.5294261849786
+s7d,A118,118,,Integrated_Optical_Density_of_HIF1a,49.583458763537
+s7d,B118,118,,Integrated_Optical_Density_of_CRMP4,41.7450280320748
+s7d,A119,119,,Integrated_Optical_Density_of_HIF1a,35.9758635485656
+s7d,B119,119,,Integrated_Optical_Density_of_CRMP4,46.78614158347
+s7d,A120,120,,Integrated_Optical_Density_of_HIF1a,63.7138737741802
+s7d,B120,120,,Integrated_Optical_Density_of_CRMP4,54.1293145427562
+s7d,A121,121,,Integrated_Optical_Density_of_HIF1a,59.0231963922412
+s7d,B121,121,,Integrated_Optical_Density_of_CRMP4,44.3627544719602
+s7d,A122,122,,Integrated_Optical_Density_of_HIF1a,59.4923833645165
+s7d,B122,122,,Integrated_Optical_Density_of_CRMP4,41.7777960443356
+s7d,A123,123,,Integrated_Optical_Density_of_HIF1a,39.0873505424631
+s7d,B123,123,,Integrated_Optical_Density_of_CRMP4,52.4368721149191
+s7d,A124,124,,Integrated_Optical_Density_of_HIF1a,66.8335317312332
+s7d,B124,124,,Integrated_Optical_Density_of_CRMP4,52.4496657110872
+s7d,A125,125,,Integrated_Optical_Density_of_HIF1a,33.1777872464926
+s7d,B125,125,,Integrated_Optical_Density_of_CRMP4,44.9305682462887
+s7d,A126,126,,Integrated_Optical_Density_of_HIF1a,57.0422851256032
+s7d,B126,126,,Integrated_Optical_Density_of_CRMP4,45.2896169438167
+s7d,A127,127,,Integrated_Optical_Density_of_HIF1a,76.2854675097197
+s7d,B127,127,,Integrated_Optical_Density_of_CRMP4,52.3204993735763
+s7d,A128,128,,Integrated_Optical_Density_of_HIF1a,38.1135640984317
+s7d,B128,128,,Integrated_Optical_Density_of_CRMP4,35.5191565850267
+s7d,A129,129,,Integrated_Optical_Density_of_HIF1a,43.2044272447667
+s7d,B129,129,,Integrated_Optical_Density_of_CRMP4,35.9253622562344
+s7d,A130,130,,Integrated_Optical_Density_of_HIF1a,51.1958163810516
+s7d,B130,130,,Integrated_Optical_Density_of_CRMP4,42.8155577874756
+s7d,A131,131,,Integrated_Optical_Density_of_HIF1a,43.9582921506056
+s7d,B131,131,,Integrated_Optical_Density_of_CRMP4,47.8655284828815
+s7d,A132,132,,Integrated_Optical_Density_of_HIF1a,31.3920388272064
+s7d,B132,132,,Integrated_Optical_Density_of_CRMP4,53.10907565598
+s7d,A133,133,,Integrated_Optical_Density_of_HIF1a,50.8227556976723
+s7d,B133,133,,Integrated_Optical_Density_of_CRMP4,64.7535621694955
+s7d,A134,134,,Integrated_Optical_Density_of_HIF1a,37.2523554352867
+s7d,B134,134,,Integrated_Optical_Density_of_CRMP4,58.5765962320201
+s7d,A135,135,,Integrated_Optical_Density_of_HIF1a,55.6831091676221
+s7d,B135,135,,Integrated_Optical_Density_of_CRMP4,48.4006147003657
+s7d,A136,136,,Integrated_Optical_Density_of_HIF1a,38.9669091891943
+s7d,B136,136,,Integrated_Optical_Density_of_CRMP4,49.8098379209731
+s7d,A137,137,,Integrated_Optical_Density_of_HIF1a,68.5992128602104
+s7d,B137,137,,Integrated_Optical_Density_of_CRMP4,39.9747063536219
+s7d,A138,138,,Integrated_Optical_Density_of_HIF1a,40.6009604919651
+s7d,B138,138,,Integrated_Optical_Density_of_CRMP4,49.8148686400761
+s7d,A139,139,,Integrated_Optical_Density_of_HIF1a,46.1352618055318
+s7d,B139,139,,Integrated_Optical_Density_of_CRMP4,47.1134136107986
+s7d,A140,140,,Integrated_Optical_Density_of_HIF1a,59.762206608436
+s7d,B140,140,,Integrated_Optical_Density_of_CRMP4,53.2271856033808
+s7d,A141,141,,Integrated_Optical_Density_of_HIF1a,35.2296282027925
+s7d,B141,141,,Integrated_Optical_Density_of_CRMP4,41.7276905644767
+s7d,A142,142,,Integrated_Optical_Density_of_HIF1a,52.7295192152495
+s7d,B142,142,,Integrated_Optical_Density_of_CRMP4,55.1934651424117
+s7d,A143,143,,Integrated_Optical_Density_of_HIF1a,65.6857130513891
+s7d,B143,143,,Integrated_Optical_Density_of_CRMP4,65.3273891300257
+s7d,A144,144,,Integrated_Optical_Density_of_HIF1a,30.7102011852652
+s7d,B144,144,,Integrated_Optical_Density_of_CRMP4,48.9123985154314
+s7d,A145,145,,Integrated_Optical_Density_of_HIF1a,52.2156063023876
+s7d,B145,145,,Integrated_Optical_Density_of_CRMP4,54.0171172209894
+s7d,A146,146,,Integrated_Optical_Density_of_HIF1a,53.118593530981
+s7d,B146,146,,Integrated_Optical_Density_of_CRMP4,56.9014399171111
+s7d,A147,147,,Integrated_Optical_Density_of_HIF1a,59.3818744613277
+s7d,B147,147,,Integrated_Optical_Density_of_CRMP4,45.9877952811416
+s7d,A148,148,,Integrated_Optical_Density_of_HIF1a,35.156591469463
+s7d,B148,148,,Integrated_Optical_Density_of_CRMP4,52.2409248181041
+s7d,A149,149,,Integrated_Optical_Density_of_HIF1a,34.1545206429886
+s7d,B149,149,,Integrated_Optical_Density_of_CRMP4,50.1259240078179
+s7d,A150,150,,Integrated_Optical_Density_of_HIF1a,56.2632987874027
+s7d,B150,150,,Integrated_Optical_Density_of_CRMP4,50.9767609854883
+s7d,A151,151,,Integrated_Optical_Density_of_HIF1a,53.5638160787982
+s7d,B151,151,,Integrated_Optical_Density_of_CRMP4,42.2699021614453
+s7d,A152,152,,Integrated_Optical_Density_of_HIF1a,53.0059142041505
+s7d,B152,152,,Integrated_Optical_Density_of_CRMP4,50.2451017425894
+s7d,A153,153,,Integrated_Optical_Density_of_HIF1a,54.1573785139637
+s7d,B153,153,,Integrated_Optical_Density_of_CRMP4,54.9799829124544
+s7d,A154,154,,Integrated_Optical_Density_of_HIF1a,41.8397033410581
+s7d,B154,154,,Integrated_Optical_Density_of_CRMP4,64.5114360779504
+s7d,A155,155,,Integrated_Optical_Density_of_HIF1a,52.787044365932
+s7d,B155,155,,Integrated_Optical_Density_of_CRMP4,59.592708260852
+s7d,A156,156,,Integrated_Optical_Density_of_HIF1a,53.5168696795841
+s7d,B156,156,,Integrated_Optical_Density_of_CRMP4,71.5318245751155
+s7d,A157,157,,Integrated_Optical_Density_of_HIF1a,41.4277829836835
+s7d,B157,157,,Integrated_Optical_Density_of_CRMP4,42.3265243711195
+s7d,A158,158,,Integrated_Optical_Density_of_HIF1a,72.389294133737
+s7d,B158,158,,Integrated_Optical_Density_of_CRMP4,58.7232063672067
+s7d,A159,159,,Integrated_Optical_Density_of_HIF1a,55.6859950509414
+s7d,B159,159,,Integrated_Optical_Density_of_CRMP4,51.8334200573835
+s7d,A160,160,,Integrated_Optical_Density_of_HIF1a,35.7043580335682
+s7d,B160,160,,Integrated_Optical_Density_of_CRMP4,71.8980293321767
+s7d,A161,161,,Integrated_Optical_Density_of_HIF1a,57.8786433036059
+s7d,B161,161,,Integrated_Optical_Density_of_CRMP4,41.9170171464484
+s7d,A162,162,,Integrated_Optical_Density_of_HIF1a,38.3038199572721
+s7d,B162,162,,Integrated_Optical_Density_of_CRMP4,41.6027815781922
+s7d,A163,163,,Integrated_Optical_Density_of_HIF1a,59.4450152449094
+s7d,B163,163,,Integrated_Optical_Density_of_CRMP4,44.0060735455597
+s7d,A164,164,,Integrated_Optical_Density_of_HIF1a,63.9031469480888
+s7d,B164,164,,Integrated_Optical_Density_of_CRMP4,28.7610427569019
+s7d,A165,165,,Integrated_Optical_Density_of_HIF1a,40.1518121797794
+s7d,B165,165,,Integrated_Optical_Density_of_CRMP4,44.7424497831923
+s7d,A166,166,,Integrated_Optical_Density_of_HIF1a,61.5605135509318
+s7d,B166,166,,Integrated_Optical_Density_of_CRMP4,42.408673384463
+s7d,A167,167,,Integrated_Optical_Density_of_HIF1a,54.9533711232379
+s7d,B167,167,,Integrated_Optical_Density_of_CRMP4,51.503937864762
+s7d,A168,168,,Integrated_Optical_Density_of_HIF1a,59.8647219199338
+s7d,B168,168,,Integrated_Optical_Density_of_CRMP4,53.4175597577715
+s7d,A169,169,,Integrated_Optical_Density_of_HIF1a,72.7615157918473
+s7d,B169,169,,Integrated_Optical_Density_of_CRMP4,68.7617083921588
+s7d,A170,170,,Integrated_Optical_Density_of_HIF1a,47.0553426079655
+s7d,B170,170,,Integrated_Optical_Density_of_CRMP4,59.5042383818605
+s7d,A171,171,,Integrated_Optical_Density_of_HIF1a,40.9551660277101
+s7d,B171,171,,Integrated_Optical_Density_of_CRMP4,44.2309634433759
+s7d,A172,172,,Integrated_Optical_Density_of_HIF1a,39.3258268444937
+s7d,B172,172,,Integrated_Optical_Density_of_CRMP4,41.0158532865164
+s7d,A173,173,,Integrated_Optical_Density_of_HIF1a,40.2102765804147
+s7d,B173,173,,Integrated_Optical_Density_of_CRMP4,54.919191715065
+s7d,A174,174,,Integrated_Optical_Density_of_HIF1a,49.0747794870307
+s7d,B174,174,,Integrated_Optical_Density_of_CRMP4,36.7976679297935
+s7d,A175,175,,Integrated_Optical_Density_of_HIF1a,54.0938236977997
+s7d,B175,175,,Integrated_Optical_Density_of_CRMP4,68.3145876585435
+s7d,A176,176,,Integrated_Optical_Density_of_HIF1a,53.3202895919602
+s7d,B176,176,,Integrated_Optical_Density_of_CRMP4,61.7944012072128
+s7d,A177,177,,Integrated_Optical_Density_of_HIF1a,59.9261989884322
+s7d,B177,177,,Integrated_Optical_Density_of_CRMP4,45.3082434789529
+s7d,A178,178,,Integrated_Optical_Density_of_HIF1a,50.1560227025348
+s7d,B178,178,,Integrated_Optical_Density_of_CRMP4,32.8686547090912
+s7d,A179,179,,Integrated_Optical_Density_of_HIF1a,67.4424089258878
+s7d,B179,179,,Integrated_Optical_Density_of_CRMP4,63.5387237416541
+s7d,A180,180,,Integrated_Optical_Density_of_HIF1a,46.8241180011445
+s7d,B180,180,,Integrated_Optical_Density_of_CRMP4,48.8546015474738
+s7d,A181,181,,Integrated_Optical_Density_of_HIF1a,80.0
+s7d,B181,181,,Integrated_Optical_Density_of_CRMP4,62.3781631197346
+s7d,A182,182,,Integrated_Optical_Density_of_HIF1a,57.50800817318
+s7d,B182,182,,Integrated_Optical_Density_of_CRMP4,34.0557234120563
+s7d,A183,183,,Integrated_Optical_Density_of_HIF1a,39.7141093230046
+s7d,B183,183,,Integrated_Optical_Density_of_CRMP4,44.0062497704622
+s7d,A184,184,,Integrated_Optical_Density_of_HIF1a,37.1492900232666
+s7d,B184,184,,Integrated_Optical_Density_of_CRMP4,50.0524369971818
+s7d,A185,185,,Integrated_Optical_Density_of_HIF1a,55.7896689829182
+s7d,B185,185,,Integrated_Optical_Density_of_CRMP4,50.4698059376474
+s7d,A186,186,,Integrated_Optical_Density_of_HIF1a,47.3184465760897
+s7d,B186,186,,Integrated_Optical_Density_of_CRMP4,45.4993452852075
+s7d,A187,187,,Integrated_Optical_Density_of_HIF1a,58.5680059291051
+s7d,B187,187,,Integrated_Optical_Density_of_CRMP4,56.2284993234749
+s7d,A188,188,,Integrated_Optical_Density_of_HIF1a,55.6788514948825
+s7d,B188,188,,Integrated_Optical_Density_of_CRMP4,39.323795706174
+s7d,A189,189,,Integrated_Optical_Density_of_HIF1a,49.1260530481175
+s7d,B189,189,,Integrated_Optical_Density_of_CRMP4,48.576205149787
+s7d,A190,190,,Integrated_Optical_Density_of_HIF1a,39.8384753831791
+s7d,B190,190,,Integrated_Optical_Density_of_CRMP4,51.2029563171189
+s7d,A191,191,,Integrated_Optical_Density_of_HIF1a,31.8218333037696
+s7d,B191,191,,Integrated_Optical_Density_of_CRMP4,55.1443883405874
+s7d,A192,192,,Integrated_Optical_Density_of_HIF1a,44.6418205751957
+s7d,B192,192,,Integrated_Optical_Density_of_CRMP4,57.1161487808889
+s7d,A193,193,,Integrated_Optical_Density_of_HIF1a,60.2767855318816
+s7d,B193,193,,Integrated_Optical_Density_of_CRMP4,38.7535790816213
+s7d,A194,194,,Integrated_Optical_Density_of_HIF1a,52.5691249295624
+s7d,B194,194,,Integrated_Optical_Density_of_CRMP4,34.6588582926437
+s7d,A195,195,,Integrated_Optical_Density_of_HIF1a,35.0511346554561
+s7d,B195,195,,Integrated_Optical_Density_of_CRMP4,62.776768218985
+s7d,A196,196,,Integrated_Optical_Density_of_HIF1a,52.0781711102141
+s7d,B196,196,,Integrated_Optical_Density_of_CRMP4,53.3231401197959
+s7d,A197,197,,Integrated_Optical_Density_of_HIF1a,54.623808556746
+s7d,B197,197,,Integrated_Optical_Density_of_CRMP4,42.5151346344344
+s7d,A198,198,,Integrated_Optical_Density_of_HIF1a,39.3937107655864
+s7d,B198,198,,Integrated_Optical_Density_of_CRMP4,65.5115197552252
+s7d,A199,199,,Integrated_Optical_Density_of_HIF1a,51.8447012713463
+s7d,B199,199,,Integrated_Optical_Density_of_CRMP4,51.1567463429285
+s7d,A200,200,,Integrated_Optical_Density_of_HIF1a,50.698504621352
+s7d,B200,200,,Integrated_Optical_Density_of_CRMP4,61.7929718406382
+s7d,A201,201,,Integrated_Optical_Density_of_HIF1a,36.2843564260325
+s7d,B201,201,,Integrated_Optical_Density_of_CRMP4,50.675184814101
+s7d,A202,202,,Integrated_Optical_Density_of_HIF1a,54.2934483241794
+s7d,B202,202,,Integrated_Optical_Density_of_CRMP4,70.6074792488198
+s7d,A203,203,,Integrated_Optical_Density_of_HIF1a,56.7294143164188
+s7d,B203,203,,Integrated_Optical_Density_of_CRMP4,67.553408424432
+s7d,A204,204,,Integrated_Optical_Density_of_HIF1a,62.9966149181033
+s7d,B204,204,,Integrated_Optical_Density_of_CRMP4,47.5103585152092
+s7d,A205,205,,Integrated_Optical_Density_of_HIF1a,62.6456246244188
+s7d,B205,205,,Integrated_Optical_Density_of_CRMP4,59.7157095095435
+s7d,A206,206,,Integrated_Optical_Density_of_HIF1a,33.4679675845149
+s7d,B206,206,,Integrated_Optical_Density_of_CRMP4,56.4537594958514
+s7d,A207,207,,Integrated_Optical_Density_of_HIF1a,38.7460995210185
+s7d,B207,207,,Integrated_Optical_Density_of_CRMP4,63.6863155753234
+s7d,A208,208,,Integrated_Optical_Density_of_HIF1a,56.1804232065039
+s7d,B208,208,,Integrated_Optical_Density_of_CRMP4,40.3507653941989
+s7d,A209,209,,Integrated_Optical_Density_of_HIF1a,56.1654314109465
+s7d,B209,209,,Integrated_Optical_Density_of_CRMP4,56.8605145999843
+s7d,A210,210,,Integrated_Optical_Density_of_HIF1a,56.1805722356725
+s7d,B210,210,,Integrated_Optical_Density_of_CRMP4,60.5842448684958
+s7d,A211,211,,Integrated_Optical_Density_of_HIF1a,80.0
+s7d,B211,211,,Integrated_Optical_Density_of_CRMP4,32.4126051357688
+s7d,A212,212,,Integrated_Optical_Density_of_HIF1a,56.850686128318
+s7d,B212,212,,Integrated_Optical_Density_of_CRMP4,38.1674148733422
+s7d,A213,213,,Integrated_Optical_Density_of_HIF1a,63.6267876821671
+s7d,B213,213,,Integrated_Optical_Density_of_CRMP4,29.6076782223989
+s7d,A214,214,,Integrated_Optical_Density_of_HIF1a,61.4480211619184
+s7d,B214,214,,Integrated_Optical_Density_of_CRMP4,47.3059316555544
+s7d,A215,215,,Integrated_Optical_Density_of_HIF1a,57.8166950156695
+s7d,B215,215,,Integrated_Optical_Density_of_CRMP4,57.1754225579596
+s7d,A216,216,,Integrated_Optical_Density_of_HIF1a,46.2167690643158
+s7d,B216,216,,Integrated_Optical_Density_of_CRMP4,65.0235705209602
+s7d,A217,217,,Integrated_Optical_Density_of_HIF1a,59.1076306459192
+s7d,B217,217,,Integrated_Optical_Density_of_CRMP4,50.7409478041977
+s7d,A218,218,,Integrated_Optical_Density_of_HIF1a,40.7260974255491
+s7d,B218,218,,Integrated_Optical_Density_of_CRMP4,66.2861554557129
+s7d,A219,219,,Integrated_Optical_Density_of_HIF1a,47.1581767191198
+s7d,B219,219,,Integrated_Optical_Density_of_CRMP4,36.198985417851
+s7d,A220,220,,Integrated_Optical_Density_of_HIF1a,44.1756374260507
+s7d,B220,220,,Integrated_Optical_Density_of_CRMP4,32.9661756064484
+s7d,A221,221,,Integrated_Optical_Density_of_HIF1a,50.9824896726358
+s7d,B221,221,,Integrated_Optical_Density_of_CRMP4,49.4445230110338
+s7e,A2,2,,Integrated_Optical_Density_of_HIF1a,16.76
+s7e,B2,2,,Integrated_Optical_Density_of_CRMP4,8.23
+s7e,A3,3,,Integrated_Optical_Density_of_HIF1a,8.14
+s7e,B3,3,,Integrated_Optical_Density_of_CRMP4,11.25
+s7e,A4,4,,Integrated_Optical_Density_of_HIF1a,10.13
+s7e,B4,4,,Integrated_Optical_Density_of_CRMP4,10.9
+s7e,A5,5,,Integrated_Optical_Density_of_HIF1a,11.63
+s7e,B5,5,,Integrated_Optical_Density_of_CRMP4,13.58
+s7e,A6,6,,Integrated_Optical_Density_of_HIF1a,6.84
+s7e,B6,6,,Integrated_Optical_Density_of_CRMP4,10.51
+s7e,A7,7,,Integrated_Optical_Density_of_HIF1a,10.01
+s7e,B7,7,,Integrated_Optical_Density_of_CRMP4,4.44
+s7e,A8,8,,Integrated_Optical_Density_of_HIF1a,10.0
+s7e,B8,8,,Integrated_Optical_Density_of_CRMP4,5.89
+s7e,A9,9,,Integrated_Optical_Density_of_HIF1a,2.98
+s7e,B9,9,,Integrated_Optical_Density_of_CRMP4,12.54
+s7e,A10,10,,Integrated_Optical_Density_of_HIF1a,14.07
+s7e,B10,10,,Integrated_Optical_Density_of_CRMP4,9.02
+s7e,A11,11,,Integrated_Optical_Density_of_HIF1a,12.4
+s7e,B11,11,,Integrated_Optical_Density_of_CRMP4,13.29
+s7e,A12,12,,Integrated_Optical_Density_of_HIF1a,7.5
+s7e,B12,12,,Integrated_Optical_Density_of_CRMP4,10.95
+s7e,A13,13,,Integrated_Optical_Density_of_HIF1a,9.31
+s7e,B13,13,,Integrated_Optical_Density_of_CRMP4,7.79
+s7e,A14,14,,Integrated_Optical_Density_of_HIF1a,12.02
+s7e,B14,14,,Integrated_Optical_Density_of_CRMP4,13.15
+s7e,A15,15,,Integrated_Optical_Density_of_HIF1a,8.95
+s7e,B15,15,,Integrated_Optical_Density_of_CRMP4,7.63
+s7e,A16,16,,Integrated_Optical_Density_of_HIF1a,9.03
+s7e,B16,16,,Integrated_Optical_Density_of_CRMP4,3.89
+s7e,A17,17,,Integrated_Optical_Density_of_HIF1a,4.19
+s7e,B17,17,,Integrated_Optical_Density_of_CRMP4,16.48
+s7e,A18,18,,Integrated_Optical_Density_of_HIF1a,12.22
+s7e,B18,18,,Integrated_Optical_Density_of_CRMP4,4.16
+s7e,A19,19,,Integrated_Optical_Density_of_HIF1a,10.5
+s7e,B19,19,,Integrated_Optical_Density_of_CRMP4,11.88
+s7e,A20,20,,Integrated_Optical_Density_of_HIF1a,11.1
+s7e,B20,20,,Integrated_Optical_Density_of_CRMP4,12.76
+s7e,A21,21,,Integrated_Optical_Density_of_HIF1a,3.89
+s7e,B21,21,,Integrated_Optical_Density_of_CRMP4,10.75
+s7e,A22,22,,Integrated_Optical_Density_of_HIF1a,16.6
+s7e,B22,22,,Integrated_Optical_Density_of_CRMP4,4.62
+s7e,A23,23,,Integrated_Optical_Density_of_HIF1a,10.62
+s7e,B23,23,,Integrated_Optical_Density_of_CRMP4,13.01
+s7e,A24,24,,Integrated_Optical_Density_of_HIF1a,8.45
+s7e,B24,24,,Integrated_Optical_Density_of_CRMP4,5.75
+s7e,A25,25,,Integrated_Optical_Density_of_HIF1a,18.12
+s7e,B25,25,,Integrated_Optical_Density_of_CRMP4,5.56
+s7e,A26,26,,Integrated_Optical_Density_of_HIF1a,9.82
+s7e,B26,26,,Integrated_Optical_Density_of_CRMP4,8.92
+s7e,A27,27,,Integrated_Optical_Density_of_HIF1a,4.2
+s7e,B27,27,,Integrated_Optical_Density_of_CRMP4,12.66
+s7e,A28,28,,Integrated_Optical_Density_of_HIF1a,8.38
+s7e,B28,28,,Integrated_Optical_Density_of_CRMP4,10.98
+s7e,A29,29,,Integrated_Optical_Density_of_HIF1a,0.85
+s7e,B29,29,,Integrated_Optical_Density_of_CRMP4,12.89
+s7e,A30,30,,Integrated_Optical_Density_of_HIF1a,14.2
+s7e,B30,30,,Integrated_Optical_Density_of_CRMP4,8.46
+s7e,A31,31,,Integrated_Optical_Density_of_HIF1a,8.33
+s7e,B31,31,,Integrated_Optical_Density_of_CRMP4,9.57
+s7e,A32,32,,Integrated_Optical_Density_of_HIF1a,7.03
+s7e,B32,32,,Integrated_Optical_Density_of_CRMP4,6.74
+s7e,A33,33,,Integrated_Optical_Density_of_HIF1a,14.29
+s7e,B33,33,,Integrated_Optical_Density_of_CRMP4,8.83
+s7e,A34,34,,Integrated_Optical_Density_of_HIF1a,3.4
+s7e,B34,34,,Integrated_Optical_Density_of_CRMP4,12.11
+s7e,A35,35,,Integrated_Optical_Density_of_HIF1a,12.14
+s7e,B35,35,,Integrated_Optical_Density_of_CRMP4,8.99
+s7e,A36,36,,Integrated_Optical_Density_of_HIF1a,1.74
+s7e,B36,36,,Integrated_Optical_Density_of_CRMP4,11.84
+s7e,A37,37,,Integrated_Optical_Density_of_HIF1a,7.35
+s7e,B37,37,,Integrated_Optical_Density_of_CRMP4,8.41
+s7e,A38,38,,Integrated_Optical_Density_of_HIF1a,5.18
+s7e,B38,38,,Integrated_Optical_Density_of_CRMP4,8.46
+s7e,A39,39,,Integrated_Optical_Density_of_HIF1a,15.85
+s7e,B39,39,,Integrated_Optical_Density_of_CRMP4,9.83
+s7e,A40,40,,Integrated_Optical_Density_of_HIF1a,17.06
+s7e,B40,40,,Integrated_Optical_Density_of_CRMP4,9.06
+s7e,A41,41,,Integrated_Optical_Density_of_HIF1a,8.68
+s7e,B41,41,,Integrated_Optical_Density_of_CRMP4,11.84
+s7e,A42,42,,Integrated_Optical_Density_of_HIF1a,13.36
+s7e,B42,42,,Integrated_Optical_Density_of_CRMP4,10.37
+s7e,A43,43,,Integrated_Optical_Density_of_HIF1a,9.28
+s7e,B43,43,,Integrated_Optical_Density_of_CRMP4,15.26
+s7e,A44,44,,Integrated_Optical_Density_of_HIF1a,12.27
+s7e,B44,44,,Integrated_Optical_Density_of_CRMP4,9.23
+s7e,A45,45,,Integrated_Optical_Density_of_HIF1a,6.99
+s7e,B45,45,,Integrated_Optical_Density_of_CRMP4,9.47
+s7e,A46,46,,Integrated_Optical_Density_of_HIF1a,3.17
+s7e,B46,46,,Integrated_Optical_Density_of_CRMP4,7.22
+s7e,A47,47,,Integrated_Optical_Density_of_HIF1a,2.79
+s7e,B47,47,,Integrated_Optical_Density_of_CRMP4,10.43
+s7e,A48,48,,Integrated_Optical_Density_of_HIF1a,11.53
+s7e,B48,48,,Integrated_Optical_Density_of_CRMP4,11.97
+s7e,A49,49,,Integrated_Optical_Density_of_HIF1a,18.99
+s7e,B49,49,,Integrated_Optical_Density_of_CRMP4,7.33
+s7e,A50,50,,Integrated_Optical_Density_of_HIF1a,11.08
+s7e,B50,50,,Integrated_Optical_Density_of_CRMP4,9.8
+s7e,A51,51,,Integrated_Optical_Density_of_HIF1a,7.9
+s7e,B51,51,,Integrated_Optical_Density_of_CRMP4,12.26
+s7e,A52,52,,Integrated_Optical_Density_of_HIF1a,17.65
+s7e,B52,52,,Integrated_Optical_Density_of_CRMP4,9.24
+s7e,A53,53,,Integrated_Optical_Density_of_HIF1a,10.95
+s7e,B53,53,,Integrated_Optical_Density_of_CRMP4,8.4
+s7e,A54,54,,Integrated_Optical_Density_of_HIF1a,10.41
+s7e,B54,54,,Integrated_Optical_Density_of_CRMP4,12.9
+s7e,A55,55,,Integrated_Optical_Density_of_HIF1a,11.01
+s7e,B55,55,,Integrated_Optical_Density_of_CRMP4,10.24
+s7e,A56,56,,Integrated_Optical_Density_of_HIF1a,9.47
+s7e,B56,56,,Integrated_Optical_Density_of_CRMP4,11.22
+s7e,A57,57,,Integrated_Optical_Density_of_HIF1a,8.76
+s7e,B57,57,,Integrated_Optical_Density_of_CRMP4,13.58
+s7e,A58,58,,Integrated_Optical_Density_of_HIF1a,4.26
+s7e,B58,58,,Integrated_Optical_Density_of_CRMP4,13.72
+s7e,A59,59,,Integrated_Optical_Density_of_HIF1a,12.01
+s7e,B59,59,,Integrated_Optical_Density_of_CRMP4,8.86
+s7e,A60,60,,Integrated_Optical_Density_of_HIF1a,9.62
+s7e,B60,60,,Integrated_Optical_Density_of_CRMP4,8.44
+s7e,A61,61,,Integrated_Optical_Density_of_HIF1a,14.77
+s7e,B61,61,,Integrated_Optical_Density_of_CRMP4,10.61
+s7e,A62,62,,Integrated_Optical_Density_of_HIF1a,8.52
+s7e,B62,62,,Integrated_Optical_Density_of_CRMP4,9.68
+s7e,A63,63,,Integrated_Optical_Density_of_HIF1a,2.37
+s7e,B63,63,,Integrated_Optical_Density_of_CRMP4,4.68
+s7e,A64,64,,Integrated_Optical_Density_of_HIF1a,9.6
+s7e,B64,64,,Integrated_Optical_Density_of_CRMP4,13.85
+s7e,A65,65,,Integrated_Optical_Density_of_HIF1a,16.8
+s7e,B65,65,,Integrated_Optical_Density_of_CRMP4,9.72
+s7e,A66,66,,Integrated_Optical_Density_of_HIF1a,8.47
+s7e,B66,66,,Integrated_Optical_Density_of_CRMP4,12.29
+s7e,A67,67,,Integrated_Optical_Density_of_HIF1a,6.44
+s7e,B67,67,,Integrated_Optical_Density_of_CRMP4,6.66
+s7e,A68,68,,Integrated_Optical_Density_of_HIF1a,5.23
+s7e,B68,68,,Integrated_Optical_Density_of_CRMP4,14.1
+s7e,A69,69,,Integrated_Optical_Density_of_HIF1a,5.8
+s7e,B69,69,,Integrated_Optical_Density_of_CRMP4,8.45
+s7e,A70,70,,Integrated_Optical_Density_of_HIF1a,8.8
+s7e,B70,70,,Integrated_Optical_Density_of_CRMP4,9.74
+s7e,A71,71,,Integrated_Optical_Density_of_HIF1a,5.28
+s7e,B71,71,,Integrated_Optical_Density_of_CRMP4,6.03
+s7e,A72,72,,Integrated_Optical_Density_of_HIF1a,15.99
+s7e,B72,72,,Integrated_Optical_Density_of_CRMP4,9.2
+s7e,A73,73,,Integrated_Optical_Density_of_HIF1a,8.87
+s7e,B73,73,,Integrated_Optical_Density_of_CRMP4,9.37
+s7e,A74,74,,Integrated_Optical_Density_of_HIF1a,10.43
+s7e,B74,74,,Integrated_Optical_Density_of_CRMP4,9.42
+s7e,A75,75,,Integrated_Optical_Density_of_HIF1a,15.75
+s7e,B75,75,,Integrated_Optical_Density_of_CRMP4,11.03
+s7e,A76,76,,Integrated_Optical_Density_of_HIF1a,16.01
+s7e,B76,76,,Integrated_Optical_Density_of_CRMP4,9.88
+s7e,A77,77,,Integrated_Optical_Density_of_HIF1a,9.15
+s7e,B77,77,,Integrated_Optical_Density_of_CRMP4,12.97
+s7e,A78,78,,Integrated_Optical_Density_of_HIF1a,11.33
+s7e,B78,78,,Integrated_Optical_Density_of_CRMP4,8.53
+s7e,A79,79,,Integrated_Optical_Density_of_HIF1a,12.94
+s7e,B79,79,,Integrated_Optical_Density_of_CRMP4,6.86
+s7e,A80,80,,Integrated_Optical_Density_of_HIF1a,9.23
+s7e,B80,80,,Integrated_Optical_Density_of_CRMP4,9.98
+s7e,A81,81,,Integrated_Optical_Density_of_HIF1a,2.89
+s7e,B81,81,,Integrated_Optical_Density_of_CRMP4,12.24
+s7e,A82,82,,Integrated_Optical_Density_of_HIF1a,12.62
+s7e,B82,82,,Integrated_Optical_Density_of_CRMP4,13.6
+s7e,A83,83,,Integrated_Optical_Density_of_HIF1a,13.58
+s7e,B83,83,,Integrated_Optical_Density_of_CRMP4,12.26
+s7e,A84,84,,Integrated_Optical_Density_of_HIF1a,11.66
+s7e,B84,84,,Integrated_Optical_Density_of_CRMP4,4.62
+s7e,A85,85,,Integrated_Optical_Density_of_HIF1a,6.31
+s7e,B85,85,,Integrated_Optical_Density_of_CRMP4,11.32
+s7e,A86,86,,Integrated_Optical_Density_of_HIF1a,9.22
+s7e,B86,86,,Integrated_Optical_Density_of_CRMP4,14.42
+s7e,A87,87,,Integrated_Optical_Density_of_HIF1a,7.64
+s7e,B87,87,,Integrated_Optical_Density_of_CRMP4,10.31
+s7e,A88,88,,Integrated_Optical_Density_of_HIF1a,8.8
+s7e,B88,88,,Integrated_Optical_Density_of_CRMP4,8.51
+s7e,A89,89,,Integrated_Optical_Density_of_HIF1a,15.19
+s7e,B89,89,,Integrated_Optical_Density_of_CRMP4,10.67
+s7e,A90,90,,Integrated_Optical_Density_of_HIF1a,16.12
+s7e,B90,90,,Integrated_Optical_Density_of_CRMP4,8.18
+s7e,A91,91,,Integrated_Optical_Density_of_HIF1a,12.68
+s7e,B91,91,,Integrated_Optical_Density_of_CRMP4,11.78
+s7e,A92,92,,Integrated_Optical_Density_of_HIF1a,12.19
+s7e,B92,92,,Integrated_Optical_Density_of_CRMP4,9.85
+s7e,A93,93,,Integrated_Optical_Density_of_HIF1a,12.71
+s7e,B93,93,,Integrated_Optical_Density_of_CRMP4,14.04
+s7e,A94,94,,Integrated_Optical_Density_of_HIF1a,9.95
+s7e,B94,94,,Integrated_Optical_Density_of_CRMP4,11.5
+s7e,A95,95,,Integrated_Optical_Density_of_HIF1a,9.7
+s7e,B95,95,,Integrated_Optical_Density_of_CRMP4,7.84
+s7e,A96,96,,Integrated_Optical_Density_of_HIF1a,7.31
+s7e,B96,96,,Integrated_Optical_Density_of_CRMP4,11.95
+s7e,A97,97,,Integrated_Optical_Density_of_HIF1a,9.78
+s7e,B97,97,,Integrated_Optical_Density_of_CRMP4,12.82
+s7e,A98,98,,Integrated_Optical_Density_of_HIF1a,19.04
+s7e,B98,98,,Integrated_Optical_Density_of_CRMP4,7.84
+s7e,A99,99,,Integrated_Optical_Density_of_HIF1a,13.48
+s7e,B99,99,,Integrated_Optical_Density_of_CRMP4,8.55
+s7e,A100,100,,Integrated_Optical_Density_of_HIF1a,8.63
+s7e,B100,100,,Integrated_Optical_Density_of_CRMP4,3.15
+s7e,A101,101,,Integrated_Optical_Density_of_HIF1a,8.11
+s7e,B101,101,,Integrated_Optical_Density_of_CRMP4,12.8
+s7e,A102,102,,Integrated_Optical_Density_of_HIF1a,6.54
+s7e,B102,102,,Integrated_Optical_Density_of_CRMP4,8.41
+s7e,A103,103,,Integrated_Optical_Density_of_HIF1a,11.5
+s7e,B103,103,,Integrated_Optical_Density_of_CRMP4,3.56
+s7e,A104,104,,Integrated_Optical_Density_of_HIF1a,11.57
+s7e,B104,104,,Integrated_Optical_Density_of_CRMP4,4.62
+s7e,A105,105,,Integrated_Optical_Density_of_HIF1a,4.23
+s7e,B105,105,,Integrated_Optical_Density_of_CRMP4,9.62
+s7e,A106,106,,Integrated_Optical_Density_of_HIF1a,11.95
+s7e,B106,106,,Integrated_Optical_Density_of_CRMP4,12.18
+s7e,A107,107,,Integrated_Optical_Density_of_HIF1a,7.72
+s7e,B107,107,,Integrated_Optical_Density_of_CRMP4,9.85
+s7e,A108,108,,Integrated_Optical_Density_of_HIF1a,15.71
+s7e,B108,108,,Integrated_Optical_Density_of_CRMP4,11.13
+s7e,A109,109,,Integrated_Optical_Density_of_HIF1a,10.63
+s7e,B109,109,,Integrated_Optical_Density_of_CRMP4,6.66
+s7e,A110,110,,Integrated_Optical_Density_of_HIF1a,16.87
+s7e,B110,110,,Integrated_Optical_Density_of_CRMP4,5.63
+s7e,A111,111,,Integrated_Optical_Density_of_HIF1a,8.17
+s7e,B111,111,,Integrated_Optical_Density_of_CRMP4,12.75
+s7e,A112,112,,Integrated_Optical_Density_of_HIF1a,8.85
+s7e,B112,112,,Integrated_Optical_Density_of_CRMP4,11.53
+s7e,A113,113,,Integrated_Optical_Density_of_HIF1a,11.2
+s7e,B113,113,,Integrated_Optical_Density_of_CRMP4,9.85
+s7e,A114,114,,Integrated_Optical_Density_of_HIF1a,14.22
+s7e,B114,114,,Integrated_Optical_Density_of_CRMP4,13.64
+s7e,A115,115,,Integrated_Optical_Density_of_HIF1a,12.26
+s7e,B115,115,,Integrated_Optical_Density_of_CRMP4,7.03
+s7e,A116,116,,Integrated_Optical_Density_of_HIF1a,5.07
+s7e,B116,116,,Integrated_Optical_Density_of_CRMP4,8.99
+s7e,A117,117,,Integrated_Optical_Density_of_HIF1a,10.73
+s7e,B117,117,,Integrated_Optical_Density_of_CRMP4,13.04
+s7e,A118,118,,Integrated_Optical_Density_of_HIF1a,10.09
+s7e,B118,118,,Integrated_Optical_Density_of_CRMP4,15.51
+s7e,A119,119,,Integrated_Optical_Density_of_HIF1a,8.28
+s7e,B119,119,,Integrated_Optical_Density_of_CRMP4,10.11
+s7e,A120,120,,Integrated_Optical_Density_of_HIF1a,7.41
+s7e,B120,120,,Integrated_Optical_Density_of_CRMP4,15.17
+s7e,A121,121,,Integrated_Optical_Density_of_HIF1a,16.99
+s7e,B121,121,,Integrated_Optical_Density_of_CRMP4,7.84
+s7e,A122,122,,Integrated_Optical_Density_of_HIF1a,8.44
+s7e,B122,122,,Integrated_Optical_Density_of_CRMP4,11.07
+s7e,A123,123,,Integrated_Optical_Density_of_HIF1a,6.62
+s7e,B123,123,,Integrated_Optical_Density_of_CRMP4,9.65
+s7e,A124,124,,Integrated_Optical_Density_of_HIF1a,12.55
+s7e,B124,124,,Integrated_Optical_Density_of_CRMP4,5.11
+s7e,A125,125,,Integrated_Optical_Density_of_HIF1a,10.52
+s7e,B125,125,,Integrated_Optical_Density_of_CRMP4,10.75
+s7e,A126,126,,Integrated_Optical_Density_of_HIF1a,9.7
+s7e,B126,126,,Integrated_Optical_Density_of_CRMP4,12.81
+s7e,A127,127,,Integrated_Optical_Density_of_HIF1a,13.13
+s7e,B127,127,,Integrated_Optical_Density_of_CRMP4,9.4
+s7e,A128,128,,Integrated_Optical_Density_of_HIF1a,11.95
+s7e,B128,128,,Integrated_Optical_Density_of_CRMP4,9.69
+s7e,A129,129,,Integrated_Optical_Density_of_HIF1a,11.45
+s7e,B129,129,,Integrated_Optical_Density_of_CRMP4,14.11
+s7e,A130,130,,Integrated_Optical_Density_of_HIF1a,13.86
+s7e,B130,130,,Integrated_Optical_Density_of_CRMP4,6.06
+s7e,A131,131,,Integrated_Optical_Density_of_HIF1a,11.13
+s7e,B131,131,,Integrated_Optical_Density_of_CRMP4,5.45
+s7e,A132,132,,Integrated_Optical_Density_of_HIF1a,7.53
+s7e,B132,132,,Integrated_Optical_Density_of_CRMP4,8.16
+s7e,A133,133,,Integrated_Optical_Density_of_HIF1a,8.55
+s7e,B133,133,,Integrated_Optical_Density_of_CRMP4,6.48
+s7e,A134,134,,Integrated_Optical_Density_of_HIF1a,7.92
+s7e,B134,134,,Integrated_Optical_Density_of_CRMP4,14.14
+s7e,A135,135,,Integrated_Optical_Density_of_HIF1a,10.84
+s7e,B135,135,,Integrated_Optical_Density_of_CRMP4,10.89
+s7e,A136,136,,Integrated_Optical_Density_of_HIF1a,5.69
+s7e,B136,136,,Integrated_Optical_Density_of_CRMP4,7.62
+s7e,A137,137,,Integrated_Optical_Density_of_HIF1a,2.67
+s7e,B137,137,,Integrated_Optical_Density_of_CRMP4,8.52
+s7e,A138,138,,Integrated_Optical_Density_of_HIF1a,10.35
+s7e,B138,138,,Integrated_Optical_Density_of_CRMP4,18.57
+s7e,A139,139,,Integrated_Optical_Density_of_HIF1a,4.65
+s7e,B139,139,,Integrated_Optical_Density_of_CRMP4,8.44
+s7e,A140,140,,Integrated_Optical_Density_of_HIF1a,2.19
+s7e,B140,140,,Integrated_Optical_Density_of_CRMP4,8.1
+s7e,A141,141,,Integrated_Optical_Density_of_HIF1a,11.49
+s7e,B141,141,,Integrated_Optical_Density_of_CRMP4,10.84
+s7e,A142,142,,Integrated_Optical_Density_of_HIF1a,7.16
+s7e,B142,142,,Integrated_Optical_Density_of_CRMP4,12.06
+s7e,A143,143,,Integrated_Optical_Density_of_HIF1a,11.98
+s7e,B143,143,,Integrated_Optical_Density_of_CRMP4,10.57
+s7e,A144,144,,Integrated_Optical_Density_of_HIF1a,7.88
+s7e,B144,144,,Integrated_Optical_Density_of_CRMP4,7.38
+s7e,A145,145,,Integrated_Optical_Density_of_HIF1a,5.51
+s7e,B145,145,,Integrated_Optical_Density_of_CRMP4,6.75
+s7e,A146,146,,Integrated_Optical_Density_of_HIF1a,5.03
+s7e,B146,146,,Integrated_Optical_Density_of_CRMP4,12.04
+s7e,A147,147,,Integrated_Optical_Density_of_HIF1a,7.94
+s7e,B147,147,,Integrated_Optical_Density_of_CRMP4,9.94
+s7e,A148,148,,Integrated_Optical_Density_of_HIF1a,8.91
+s7e,B148,148,,Integrated_Optical_Density_of_CRMP4,5.13
+s7e,A149,149,,Integrated_Optical_Density_of_HIF1a,6.71
+s7e,B149,149,,Integrated_Optical_Density_of_CRMP4,13.68
+s7e,A150,150,,Integrated_Optical_Density_of_HIF1a,8.88
+s7e,B150,150,,Integrated_Optical_Density_of_CRMP4,12.38
+s7e,A151,151,,Integrated_Optical_Density_of_HIF1a,3.86
+s7e,B151,151,,Integrated_Optical_Density_of_CRMP4,9.58
+s7e,A152,152,,Integrated_Optical_Density_of_HIF1a,10.06
+s7e,B152,152,,Integrated_Optical_Density_of_CRMP4,9.22
+s7e,A153,153,,Integrated_Optical_Density_of_HIF1a,2.83
+s7e,B153,153,,Integrated_Optical_Density_of_CRMP4,11.05
+s7e,A154,154,,Integrated_Optical_Density_of_HIF1a,9.22
+s7e,B154,154,,Integrated_Optical_Density_of_CRMP4,7.98
+s7e,A155,155,,Integrated_Optical_Density_of_HIF1a,12.79
+s7e,B155,155,,Integrated_Optical_Density_of_CRMP4,5.82
+s7e,A156,156,,Integrated_Optical_Density_of_HIF1a,14.37
+s7e,B156,156,,Integrated_Optical_Density_of_CRMP4,10.75
+s7e,A157,157,,Integrated_Optical_Density_of_HIF1a,16.86
+s7e,B157,157,,Integrated_Optical_Density_of_CRMP4,5.34
+s7e,A158,158,,Integrated_Optical_Density_of_HIF1a,3.77
+s7e,B158,158,,Integrated_Optical_Density_of_CRMP4,11.48
+s7e,A159,159,,Integrated_Optical_Density_of_HIF1a,13.03
+s7e,B159,159,,Integrated_Optical_Density_of_CRMP4,5.52
+s7e,A160,160,,Integrated_Optical_Density_of_HIF1a,14.83
+s7e,B160,160,,Integrated_Optical_Density_of_CRMP4,9.46
+s7e,A161,161,,Integrated_Optical_Density_of_HIF1a,13.92
+s7e,B161,161,,Integrated_Optical_Density_of_CRMP4,9.4
+s7e,A162,162,,Integrated_Optical_Density_of_HIF1a,6.28
+s7e,B162,162,,Integrated_Optical_Density_of_CRMP4,15.53
+s7e,A163,163,,Integrated_Optical_Density_of_HIF1a,11.65
+s7e,B163,163,,Integrated_Optical_Density_of_CRMP4,6.72
+s7e,A164,164,,Integrated_Optical_Density_of_HIF1a,17.44
+s7e,B164,164,,Integrated_Optical_Density_of_CRMP4,5.38
+s7e,A165,165,,Integrated_Optical_Density_of_HIF1a,4.01
+s7e,B165,165,,Integrated_Optical_Density_of_CRMP4,8.36
+s7e,A166,166,,Integrated_Optical_Density_of_HIF1a,11.91
+s7e,B166,166,,Integrated_Optical_Density_of_CRMP4,6.53
+s7e,A167,167,,Integrated_Optical_Density_of_HIF1a,14.45
+s7e,B167,167,,Integrated_Optical_Density_of_CRMP4,8.01
+s7e,A168,168,,Integrated_Optical_Density_of_HIF1a,7.21
+s7e,B168,168,,Integrated_Optical_Density_of_CRMP4,11.4
+s7e,A169,169,,Integrated_Optical_Density_of_HIF1a,12.33
+s7e,B169,169,,Integrated_Optical_Density_of_CRMP4,12.2
+s7e,A170,170,,Integrated_Optical_Density_of_HIF1a,5.72
+s7e,B170,170,,Integrated_Optical_Density_of_CRMP4,15.19
+s7e,A171,171,,Integrated_Optical_Density_of_HIF1a,6.75
+s7e,B171,171,,Integrated_Optical_Density_of_CRMP4,7.95
+s7e,A172,172,,Integrated_Optical_Density_of_HIF1a,6.73
+s7e,B172,172,,Integrated_Optical_Density_of_CRMP4,18.08
+s7e,A173,173,,Integrated_Optical_Density_of_HIF1a,10.77
+s7e,B173,173,,Integrated_Optical_Density_of_CRMP4,15.91
+s7e,A174,174,,Integrated_Optical_Density_of_HIF1a,9.64
+s7e,B174,174,,Integrated_Optical_Density_of_CRMP4,9.41
+s7e,A175,175,,Integrated_Optical_Density_of_HIF1a,13.82
+s7e,B175,175,,Integrated_Optical_Density_of_CRMP4,2.93
+s7e,A176,176,,Integrated_Optical_Density_of_HIF1a,6.24
+s7e,B176,176,,Integrated_Optical_Density_of_CRMP4,9.94
+s7e,A177,177,,Integrated_Optical_Density_of_HIF1a,9.47
+s7e,B177,177,,Integrated_Optical_Density_of_CRMP4,10.24
+s7e,A178,178,,Integrated_Optical_Density_of_HIF1a,13.84
+s7e,B178,178,,Integrated_Optical_Density_of_CRMP4,2.91
+s7e,A179,179,,Integrated_Optical_Density_of_HIF1a,12.24
+s7e,B179,179,,Integrated_Optical_Density_of_CRMP4,10.11
+s7e,A180,180,,Integrated_Optical_Density_of_HIF1a,4.7
+s7e,B180,180,,Integrated_Optical_Density_of_CRMP4,9.66
+s7e,A181,181,,Integrated_Optical_Density_of_HIF1a,12.66
+s7e,B181,181,,Integrated_Optical_Density_of_CRMP4,7.51
